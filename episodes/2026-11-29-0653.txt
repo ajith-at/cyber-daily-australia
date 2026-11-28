@@ -1,0 +1,87 @@
+It's Sunday the twenty-ninth of November, twenty twenty-six, and from Melbourne this is U51 with a Sunday Special. We checked the overnight news to about six this morning, Melbourne time, and nothing in it outranks today's topic, so let's go straight to it.
+
+Today's Special: when the pipeline is the perimeter. In a single week, three companies described incidents that began not with a broken customer login, but with a developer's account or a build system's credentials. Over the next twenty minutes or so we'll look at what happened at 1Password, Todoist and Defang, how attackers are turning pull requests into the payload, what the research says about code review, and five things defenders and leaders should do now.
+
+Part one. The vault held, the pipeline didn't.
+
+On the nineteenth of November, 1Password began investigating signs that an attacker had access to an employee's corporate GitHub account. According to the company's own update, that one account was enough to reach 1Password's source code and to push malicious code to backend services. Those services then downloaded account records for a subset of users: names, email addresses, account identifiers, creation and last sign-in times, public keys, the parameters used by its Secure Remote Password sign-in protocol, and tokens from certain invitation, provisioning and recovery emails.
+
+The attacker also copied private source code and reached 1Password's continuous integration and continuous delivery system, the CI/CD pipeline that builds and ships its software, which holds infrastructure secrets. 1Password says the exposed credentials have been rotated or revoked.
+
+Now the part that matters for anyone who uses the product. 1Password says vaults and their contents were not affected, nor were the keys that protect them, account recovery keys, or the apps and browser extensions. It has lengthened the codes it sends by email from six digits to ten characters, and it says it has found no internal evidence of account takeovers using the exposed provisioning tokens.
+
+What we still don't know is how that GitHub account was compromised, and how many users are affected. As of this morning, 1Password hasn't published a number, and its root-cause analysis is promised "in the coming weeks". So we won't guess at a figure.
+
+The cryptography did its job. The way in was the identity and the pipeline wrapped around the product. Which raises the question for today: if one developer account can push code into production services, where exactly is your perimeter?
+
+Part two. Same door, different buildings.
+
+Todoist is next. Its help centre sets out what happened on the twenty-second and twenty-third of November. An attacker used a stolen version-control credential to modify automated workflows in three repositories and to collect more credentials along the way. The attacker could read source code, but Todoist found no changes to its application code. One of the harvested credentials let the attacker change how employees access internal systems, take over an employee's work account and reach cloud infrastructure, before the access was blocked on the twenty-third.
+
+How the first credential was stolen is still unknown. Todoist's leading theory is a compromised employee device, and it says that is not confirmed.
+
+The scale, in Todoist's own approximate figures: about six per cent of users had their email addresses and old salted password hashes downloaded. Those were legacy hashes the company has since retired, and it has seen no sign of sign-ins to those accounts. Much smaller groups were affected in other ways. Around three thousandths of one per cent of users had API or Slack integration tokens exposed, and around one thousandth of one per cent each had content searched for credentials or connected Outlook mailboxes involved. The detail on what was searched and how is in the show notes.
+
+The lesson from Todoist is that workflows are code with credentials attached. Change a workflow, and you can mint yourself more access.
+
+Defang's account, published on the twenty-fourth of November, is shorter and arguably more instructive. A GitHub App meant for local development and testing had been installed on two of Defang's repositories, and in the company's words it "had more permissions than it needed, including permission to change deployment environments." Acting as that app, the attacker pushed a commit and tagged it as a release. Defang's production deployment trusted release tags, so the code ran in its build pipeline with production credentials, and those credentials were copied. The database was copied the same morning, the twelfth of November, UTC.
+
+Defang confirmed all this from its logs on the twenty-third of November, after a routine security scan found suspicious activity. That's eleven days later. It has replaced the production credentials and emailed users, and it is still checking whether the copied credentials were used after the twelfth.
+
+Two design choices combined at Defang: a development identity that could reach production, and a production system that trusted a tag anyone with push access could create. Neither is exotic. Both are common. And the eleven-day gap matters as much as the root cause. A team that cannot see who changed a deployment environment, or when a release tag appeared, will learn about it from a scan, a customer or a ransom note, and none of those arrives quickly.
+
+One more name, with a caution attached. SAP told BleepingComputer it has identified suspicious activity and has found no evidence of unauthorised access to customer business data. Germany's Der Spiegel, citing insiders and an internal memo, reports that stolen employee tokens were used to copy and modify source code on GitHub. SAP has not confirmed that detail, so treat it as reporting, not fact.
+
+To be clear, none of these incidents has been publicly linked to the others. Different companies, no stated connection, but the same weakness: developer and build identities carrying production-grade power.
+
+Part three. When the pull request is the payload.
+
+A quick definition first. A pull request is a proposed change that a project's maintainers review before merging it. Most projects also run automated builds and tests on that change the moment it arrives, often with access to secrets. That convenience is exactly what attackers are leaning on.
+
+So far we've looked at attackers inside one company's pipeline. The same door can be opened from the outside, against open-source projects.
+
+Security firm StepSecurity has been tracking a campaign it calls PolinRider. On the nineteenth of October, rewritten commits were force-pushed into open pull requests at four projects: AsyncAPI, CircuitVerse, Open Food Facts and Jaeger. At CircuitVerse, the pull-request workflow that builds desktop releases ran the hidden loader, and the maintainers later deleted the forty installers it had published. Open Food Facts' build pipeline also ran on the poisoned commits, although those runs failed. At AsyncAPI and Jaeger, the loader did not run. At AsyncAPI, that was because workflows triggered by pull requests from forks need a maintainer's approval before they start. A deeply unglamorous setting, and it did exactly what it was meant to.
+
+Here's the part that should worry reviewers. At AsyncAPI, the malicious commits were replaced within thirty to forty minutes, leaving a clean final diff. Someone reading only the finished change would have seen nothing wrong. StepSecurity says it found the loader in 576 of the 622 repositories it checked. Some press coverage attributes the campaign to North Korea, but StepSecurity's own write-up makes no state attribution, and neither will we.
+
+The second case is a GitHub Actions secret stealer that GitGuardian calls wfx-loot, published on the thirteenth of November. It was pushed into public repositories using stolen GitHub credentials. A small precursor ran between the twenty-fourth and twenty-ninth of October. A mass wave followed from the tenth of November and was still running on the twelfth, when GitGuardian's public account ends. A GitHub search on the twelfth found sixty-six thousand probe pull requests and about twenty-eight thousand cache-refresh commits on default branches. Those are counts of pushes, not a confirmed count of stolen secrets.
+
+GitHub held the variants that changed workflow files, and they never started. But one variant hid in an npm install hook and changed no workflow file at all, so projects' own unchanged workflows ran it. GitGuardian found public job logs from 19 repositories showing it running, 18 of them reporting delivery. And one more number: 431 of the accounts used in the campaign, about twenty per cent, had already been compromised in an earlier wave called GhostAction.
+
+That's the lesson of part three. The stolen credential is the reusable asset. Rotate the secrets a build job could reach, but leave the token that pushed the code alive, and the door is still open.
+
+Part four. A reality check on review.
+
+If pull requests are the delivery vehicle, review is the checkpoint. And with AI tools now writing and reviewing a growing share of code, more changes are landing in front of reviewers. So how good is the checkpoint?
+
+A Queen's University study of 1.02 million reviewed pull requests across 207 GitHub projects found that review involving AI agents is associated with faster decisions under some adoption patterns. But, in the authors' words, "these efficiency gains do not translate into better review quality."
+
+A separate survey of 239 practitioners in 31 countries found that about 65 per cent report lower initial trust in pull requests written by AI, and that their willingness to block approval when they're uncertain rises from about 19 to about 44 per cent. Those figures are self-reported attitudes, not observed behaviour, so they tell us what reviewers say they do.
+
+And yesterday a sharper data point arrived. Todoist's founder and chief executive, Amir Salihefendić, wrote on X that during the attack, the attacker "submitted PRs containing extreme data-exfiltration code", and that the company's internal AI code reviewer "reviewed them like completely normal PRs". He added that any good junior developer would have flagged them, and that it is "very dangerous to assume these systems have common sense and can operate with agency without very strict guardrails." Todoist's incident timeline shows it has since added automated review specifically to flag potential data exfiltration. This is one executive's account on social media, and Todoist hasn't published the pull requests themselves.
+
+The point isn't that the model failed in some dramatic way. A reviewer, human or automated, was treated as a gate it was never designed to be, with no human approval standing between untrusted changes and the pipeline. Put that next to AsyncAPI's clean final diff, and the weak point is clear: a fast approval, with nothing checking what actually ran.
+
+What remains unknown is substantial. We don't have root causes from 1Password or Todoist, we don't know whether Defang's credentials were reused, and SAP's details are unconfirmed. And again, nothing publicly links any of these incidents to one another.
+
+Review is a control only if it covers what executed, not just what merged.
+
+Part five. What defenders and leaders should do.
+
+Here are five takeaways.
+
+One. Treat developer accounts, tokens and GitHub Apps as production credentials. Use short-lived tokens, phishing-resistant multi-factor authentication and device compliance checks, and remove standing admin rights from any account that can push to the build system. In practice, that means your source-control platform belongs in the same identity reviews, logging and alerting as your cloud console. That's the 1Password and Todoist lesson.
+
+Two. Split privileges so that a development or test identity can't reach production secrets, and don't let a release tag on its own trigger a production deployment. Use environment protection rules that need a named approver. And audit every installed app and integration for the permissions it actually holds, not the ones you remember granting. That's Defang.
+
+Three. Make untrusted pull requests wait for a person. Require maintainer approval before workflows from forks run, look for force-pushed rewrites rather than reading only the final diff, and remember that an npm install step can run a hook that a workflow-file check never sees. That's AsyncAPI, PolinRider and wfx-loot.
+
+Four. After an incident, rotate both the secrets a job could reach and the credential that allowed the push. Treat invitation, recovery and provisioning tokens as live keys. That's the GhostAction overlap and 1Password. It's also worth rehearsing this before you need it: know where your pipeline secrets live, who can rotate them, and how long it takes.
+
+Five. Faster review is not better review. For changes written or reviewed with AI, require evidence you can point to, such as tests, provenance and a named accountable reviewer, not just a green tick. And don't let an AI reviewer's approval stand in for a human gate on code from outside.
+
+For leaders, three questions to put to your engineering team this week: who can push to the pipeline, what can that identity reach, and how long would it take you to find out? Defang confirmed its intrusion, and replaced its production credentials, eleven days later, after a routine scan.
+
+None of these victims is Australian, but the tooling is the same here. The Australian Signals Directorate's Australian Cyber Security Centre has a standing alert on the ongoing targeting of online code repositories, warning that actors get in through compromised credentials and authentication tokens, and advising organisations to rotate potentially exposed secrets. Its Essentials for Cloud guidance is just as direct: harden development pipelines and their credentials, and restrict who can approve and deploy changes to production. Both links are in the show notes.
+
+That's the Sunday Special. The full timelines, affected data lists and every source are in the show notes at u51.org. The daily brief returns tomorrow morning. Thanks for listening to the U51 Cyber and AI Security Botcast, and enjoy the rest of your Sunday.
