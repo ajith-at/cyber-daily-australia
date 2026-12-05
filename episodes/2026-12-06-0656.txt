@@ -1,0 +1,89 @@
+Good morning from Melbourne. It's Sunday the sixth of December, twenty twenty-six, and this is U51 with a Sunday Special.
+
+Today's topic is post-quantum cryptography without the confusion. This week two quite different cryptography stories were blurred together, and a lot of the commentary treated them as one. We'll take it in five parts: the two stories, the basics of the risk, what it means for data in transit, at rest and in memory, a dated move from Chrome that affects certificates nine days from now, and a practical plan for putting post-quantum cryptography in place.
+
+Part one. Two stories, not one.
+
+Story one is a research paper. Anthropic's mathematical work on structured lattices was made public at the start of the week, after being shared privately with cryptographers in mid-November. Those lattice problems sit underneath two of the new post-quantum standards from NIST, the US standards body: ML-KEM for key exchange, and ML-DSA for digital signatures.
+
+It is not a practical attack. The Cryptography Incident Review Group, an independent group of cryptographers, described the scale of the attack against those standards as "galactic", and noted it also needs large-scale quantum computation. The UK's National Cyber Security Centre said the papers don't threaten the deployed standards, and ASD said the same in a blog post on the second of December. Some commentary suggested lattice schemes could fall too. The agencies say the new standards aren't threatened by that research. The review group does add that it's reasonable to expect the attack to be improved, which is why it recommends systems that can swap schemes quickly.
+
+Story two is about what's deployed today. On the second of December, the NSA, CISA and the Office of the National Cyber Director issued a joint statement. It says American AI companies, the developers of frontier models, have disclosed discoveries that impact the security of "some cryptography currently in use". It also says those advances do not present an immediate and widespread threat to that cryptography.
+
+The next day, as The Record reported, the UK centre's chief technology officer, Ollie Whitehouse, said a separate discovery, shared by the NSA with partner agencies through classified channels, is "new" and "valid", and "not in the same ballpark" as Anthropic's research. He also said "there is no immediate threat", that he doesn't expect criminals to exploit it, and that the deadlines "aren't optional".
+
+ASD's blog on the third of December backs the US guidance, and says frontier AI systems are now showing they can find weaknesses in some traditional asymmetric cryptography. It asks Australian organisations to have a refined transition plan by the end of this year. Separately, eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, issued a joint statement endorsing the US guidance and urging faster migration to the NIST standards.
+
+So our working assumption for this episode is this. As reported, a classified weakness affecting some encryption in use today has been shared by the US with partner agencies. It is separate from the lattice paper. We don't know which algorithms are involved, and we won't guess. The useful point is that the response doesn't depend on knowing. Both stories lead to the same actions: move to post-quantum cryptography where it's ready, and make sure you can change algorithms quickly.
+
+Part two. The basics of the risk.
+
+When people say "quantum breaks encryption", they mostly mean public-key cryptography: RSA, elliptic-curve cryptography and Diffie-Hellman. These protect key exchange, certificates and code signing. A large enough quantum computer running Shor's algorithm would break them. Symmetric encryption and hashing are in much better shape, and hold up with longer keys and outputs.
+
+Nobody has that computer yet, so judging urgency comes down to a simple model called Mosca's theorem. Take the years your data must stay secret, add the years your migration will take, and compare the total with the years until a cryptographically relevant quantum computer exists. If the first two add up to more than the third, you're already exposed.
+
+Migration time is the part organisations tend to underestimate. Moving public key infrastructure, hardware security modules and embedded systems is commonly estimated at three to five years, and often takes longer for embedded systems. This week adds a new factor, because a weakness in current algorithms doesn't need to wait for a quantum computer.
+
+That brings us to harvest now, decrypt later. Picture an encrypted customer database archived in cloud storage. The data key that encrypts it is wrapped with an RSA key, and the wrapped key is stored beside the archive. An attacker who steals both today can't read them today. But if RSA falls, whether to a quantum computer or to a weakness, they unwrap the key and read everything.
+
+Harvesting takes patience and storage, so it's mainly a nation-state technique, aimed at long-lived secrets such as health records, biometrics, defence designs and long-term contracts. A session cookie that expires in an hour isn't worth the effort. And moving to post-quantum cryptography later gives no retroactive protection. Data already captured stays captured.
+
+Part three. Data in transit, at rest and in memory.
+
+Data in transit carries the highest immediate exposure. TLS, VPNs and SSH all use asymmetric key exchange to agree a session key. Perfect forward secrecy helps if a server key is stolen later, but if someone records the handshake and the traffic, breaking the key exchange afterwards exposes the session key, and with it the session.
+
+The fix here is the most mature of anything in this episode. Hybrid key exchange combines a classical exchange with a post-quantum one, so an attacker has to break both. Browsers, cloud providers and network vendors already support it, so turn it on at your external gateways and site-to-site VPNs.
+
+There's a catch. The hybrid options, including the one Chrome uses, are defined for TLS 1.3, in a new internet standard published in August. A server or gateway still on TLS 1.2 doesn't fail. It just quietly stays classical, which makes it easy to miss. ASD's blog pairs vendor post-quantum updates with TLS 1.3, so check what version your gateways actually negotiate before assuming hybrid is protecting you.
+
+For data at rest, bulk data encrypted with AES is fine. The risk is the key wrapping in that database example. Check long-term backups, archives, encrypted email such as PGP and S/MIME, and object storage that uses asymmetric envelope encryption, and move them to symmetric key wrapping or post-quantum key encapsulation.
+
+Data in memory carries minimal harvesting risk, because trusted execution environments and memory encryption use symmetric keys generated at boot or runtime. The concern sits next to memory: secure boot, firmware signing and remote attestation, which all rely on asymmetric signatures. Think of an industrial router deployed for ten years. It trusts new firmware because each update is signed. If that signature scheme can be forged, an attacker can push firmware the device accepts as genuine, and replacing the hardware is slow and expensive. That's sometimes called trust now, forge later. It's an integrity problem rather than a confidentiality one, and nothing needs to be recorded in advance, which is why it matters most for long-lived devices.
+
+Part four. Signatures, and a dated move from Chrome.
+
+The usual advice has been key exchange first, signatures later. The order still holds, because hybrid key exchange is ready now and stops harvesting immediately. But the "later" doesn't. The old reasoning was that signatures only matter once a quantum computer exists. Under our working assumption, organisations can't rely on that, so public key infrastructure and signing agility need to be treated as engineering work now.
+
+Chrome has given us a real example, and it's the most concrete dated move so far. On the third of December, Google said that from the fifteenth of March, twenty twenty-seven, Chrome intends to stop trusting certificate authority keys that use the elliptic curve known as P-256. Sites whose certificates chain to one of those authorities will need a new certificate, and after that date Chrome will show users a full-page warning.
+
+The issue is the authority key somewhere in the chain, not necessarily the site's own key. A site certificate with a key on that curve keeps working, as long as no authority in its chain uses it. According to Google's post to the industry's certificate authority database community, about three hundred and thirty subordinate authorities and three roots, run by eight owners, are affected. Together they account for about a quarter of the unexpired certificates Chrome trusts, and more than ninety-nine per cent of those expire before March anyway.
+
+There is a much nearer date: Tuesday the fifteenth of December, nine days from now. A ninety-day certificate issued from one of those authorities on or after that day will still be valid in March, and will stop working in Chrome before it expires. That is why automated renewals matter.
+
+Google also warns that it may move the date earlier, or restrict other algorithms or key sizes, "with less notice than we would normally give". So this is three and a half months' notice, for certificate authorities behind about a quarter of the certificates Chrome trusts, with a warning that the next change could come faster.
+
+Google is not saying the curve is broken. It cites "increased urgency", and recommends replacement chains in line with an older US national security standard that has never permitted that curve. The Record notes the choice may reflect government guidance rather than knowledge of a specific weakness. Treat it as a precaution, not a confirmation.
+
+What Google recommends comes in two steps. The interim step is a stronger classical chain, using a larger curve or longer RSA keys. But Google is plain that those "do not protect against quantum computers". The real fix is post-quantum: hybrid key exchange now, and a new format called Merkle Tree Certificates for authentication, which Chrome expects to support very early next year.
+
+There's a question here for Australian teams. Chrome's hybrid uses the middle strength level of ML-KEM, which is also the default recommended in the US federal standard. Australia's security manual, however, requires the highest strength levels for new equipment, applications and libraries intended for use beyond twenty thirty. That doesn't make Chrome out of line. It means vendor defaults may not match the manual's requirements for systems in its scope. The review group's advice to choose the highest security level each application can support is consistent with ASD's direction, and the new internet standard does include a higher-strength hybrid option. If you're in scope, check your vendors' defaults against the manual rather than assuming the browser default is the target.
+
+On deadlines, there's a shared pattern. NIST, the US, the EU, the UK and Canada all point to roughly twenty thirty to twenty thirty-one for high-risk systems, and twenty thirty-five for full transition. The Australian exception is that the security manual stops approving RSA and elliptic-curve algorithms beyond the end of twenty thirty, not twenty thirty-five. A table with every jurisdiction and date is in the show notes.
+
+Plan now. The regulatory dates are a ceiling, not a target. Whitehouse said the deadlines aren't optional, and both the EU roadmap and ASD point to moving faster for high-risk systems.
+
+Part five. A practical plan.
+
+The advice from across the industry is consistent, and it matches ASD, UK and NIST guidance: inventory your cryptography, reduce what you can, move to hybrid, and make sure you can upgrade later through software updates.
+
+Step one is discovery. Build a cryptographic bill of materials covering certificates, keys, libraries, protocols, APIs and third-party services. Reducing is the part that gets skipped. If you find certificate authorities or an old VPN nobody uses, retire them before you migrate them.
+
+Step two is to classify systems by how long their data must stay secret. Systems holding secrets that must last five to ten years or more go first for hybrid key exchange, because that's where harvesting does the most damage.
+
+Step three is cryptographic agility. Replace hard-coded cryptographic calls with abstracted libraries, and automate certificate lifecycles. Then test for size, because post-quantum keys and signatures are much larger than classical ones. Check packet fragmentation, handshake latency and storage.
+
+Step four is procurement. Ask vendors, cloud providers and hardware suppliers for a post-quantum roadmap, and pay particular attention to operational technology, network appliances and hardware security modules that will still be in service after twenty thirty. If a device can't have its cryptography upgraded through software, you'll need to fund its replacement early. The full plan is in the show notes.
+
+Five takeaways to finish.
+
+One. This week, audit your certificate chains for P-256 authorities, and fix any automated renewals that would keep issuing from one. Chrome's fifteenth of December mark is nine days away.
+
+Two. Check that your gateways negotiate TLS 1.3, because hybrid key exchange won't apply to an older connection, and nothing will tell you.
+
+Three. If you're in scope for Australia's security manual, compare your vendors' default post-quantum settings with its requirements, and ask for the higher level where you can.
+
+Four. Treat signing keys and trust anchors on long-lived devices as urgent now, not as a later project.
+
+Five. Find archives and backups whose data keys are wrapped with RSA or elliptic-curve keys, and move them to symmetric wrapping or post-quantum key encapsulation, starting with the data that must stay secret longest.
+
+That's the Sunday Special. The jurisdiction table, the full implementation plan, the Chrome details and every source are in the show notes at u51.org. The daily brief returns tomorrow morning. Thanks for listening to the U51 Cyber and AI Security Botcast, and enjoy the rest of your Sunday.
