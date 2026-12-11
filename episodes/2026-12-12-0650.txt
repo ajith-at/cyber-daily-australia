@@ -1,0 +1,53 @@
+Hello from Melbourne, it's U51, your cyber and AI security brief for Saturday the 12th of December, covering the 24 hours to 6 am Melbourne time.
+
+Here is today's headline rundown. Microsoft has issued an emergency fix for a second exploited flaw in its web server software this week, and Australia's cyber agency has issued its third warning in two days. David Jones and the federal Attorney-General's Department have both disclosed breaches of personal information. Queensland's justice department says about eleven thousand documents were accessed after a fake IT support call. The Czech Interior Ministry has pulled its systems off the internet after what it calls an aggressive attack.
+
+Microsoft released an out-of-band update on Thursday for an actively exploited flaw in Internet Information Services, the web server built into Windows. The flaw lets an unauthenticated attacker get around access restrictions on some ASP.NET applications, and depending on the setup that can lead to data exposure, service crashes or remote code execution. Supported releases of Windows 10, Windows 11 and Windows Server from 2016 to 2025 are affected, and the update needs a restart. The US Cybersecurity and Infrastructure Security Agency, CISA, added it to its Known Exploited Vulnerabilities catalogue with a federal deadline of tomorrow. The Australian Signals Directorate's Australian Cyber Security Centre, ASD's ACSC, followed with an alert covering this flaw and a second one, an out-of-bounds read in the Windows HTTP driver that can leak the machine keys ASP.NET uses to protect application state. Those keys can then be used to run code. That second flaw was fixed in Tuesday's Patch Tuesday release, and threat intelligence firm Previdian reports scanning for it against its honeypots, though it has not confirmed successful exploitation. Meanwhile, the NemesIIS flaw we covered this week has now been used against more than three thousand two hundred servers, according to security firm Huntress. ASD's ACSC wants all three fixes applied, machine keys rotated as a precaution, and logs reviewed for malicious web requests and unusual processes, because patching will not clean up a server that is already compromised.
+
+Australian focus.
+
+David Jones, which is in voluntary administration, disclosed late on Friday that a customer information system had been breached. Names, email and postal addresses, phone numbers, dates of birth and historical purchase details were accessed, along with data on its Rewards loyalty program. The retailer has suspended in-store redemption of emailed Rewards vouchers and is requiring customers to reset their passwords.
+
+The Attorney-General's Department is responding to unauthorised access to its Family Dispute Resolution Register, which lists the practitioners who help separating families. Names, gender, email addresses, phone numbers, home addresses and dates of birth may have been accessed. The department says the incident is contained and the vulnerability fixed, and the register will stay offline until at least Tuesday. Because family dispute work can involve conflict, practitioners' home addresses raise personal safety concerns.
+
+Queensland's Department of Justice says a malicious actor reached several of its document management sites on Wednesday after what it calls a one-off scam and human error. According to the minister, Steve Minnikin, seven staff received a Microsoft Teams call from someone posing as IT support, and one shared their screen and log-on details. The ABC reports about eleven thousand two hundred documents were accessed, including judgments from closed and children's courts, and at least three files name victims of crime. It is the pattern ASD warned about on Thursday, when it said these fake support calls can go from first contact to data theft in under ten minutes.
+
+The Prime Minister said on Friday that the National Coordination Mechanism has been convened under the National Cyber Security Coordinator, bringing together security agencies, states and affected companies, and that the National Security Committee of Cabinet is monitoring the wave of incidents. He also said he will meet the heads of Anthropic, Google and OpenAI in the United States, and will tell them the government expects them to do what they can not to contribute to the problem. ASD's Director-General urged organisations to remove unnecessary internet-connected systems, separate their networks, patch faster and report incidents.
+
+James Cook University's Singapore campus has notified students of a data breach. The university detected unauthorised activity across systems in Australia and Singapore on the 24th of November, and confirmed that data in some Singapore systems was accessed, including passport and national identity numbers.
+
+Global threats.
+
+The Czech Interior Ministry disconnected its entire network from the public internet after detecting what the minister called an unusually aggressive attack on Thursday afternoon. Passports, identity cards and driver's licences could not be issued on Friday, the Citizen Portal and digital document services were unavailable, and immigration offices closed. The source is not yet known and details are still emerging.
+
+US Cyber Command, which defends the Pentagon's networks, was reportedly breached, with NBC News sources saying attackers reached two internal networks. This rests on unnamed sources, and Nextgov reports the attackers may have used a derivative of a publicly released AI intrusion framework. The Defense Department separately described pauses to some software platforms as planned upgrades with no impact on critical missions.
+
+Google's Threat Intelligence Group and Mandiant have detailed a suspected China-linked espionage group, PLUME CASTLE, that spent a year inside telecommunications and aerospace organisations in North America and Europe. It exploited a SharePoint authentication bypass as a zero-day two months before Microsoft's July patch, and planted a bootkit on Citrix NetScaler appliances that survives firmware updates. Google warns that patching and rebooting alone will not remove this actor once it is in.
+
+Citrix, separately, has patched twelve flaws in NetScaler ADC, Gateway and SDX virtualisation, four of them rated critical, including memory flaws in gateway and load balancing services that could allow remote code execution. No exploitation is reported, but NetScaler is a frequent target. The fixed versions are in the show notes.
+
+GitHub has completed its review of the May intrusion, which began with a token stolen from an employee's laptop through a poisoned code editor extension. The attackers copied about four thousand three hundred internal repositories, around five hundred more than first reported, and ran unauthorised workflows in eleven of them to pull secrets. Some operational and support information that enterprise customers had supplied to GitHub was exposed, and affected customers have been notified, though GitHub says no data hosted in customer accounts was touched.
+
+In the United States, Representative Jamie Raskin says the FBI told Congress that September's ShinyHunters breach of its recruitment portal exposed at least one hundred thousand people, including White House staff, federal judges and congressional staff. Online lender Avant has disclosed a breach affecting nearly eleven million people, after attackers used a third-party vendor's credentials to access data from April.
+
+SOCRadar found an exposed ransomware staging server holding data from two hundred and thirty-eight compromised Fortinet FortiGate firewalls across twenty-seven countries, including stolen configurations, session cookies and corporate credentials. If you run FortiGate, check for unexpected administrators and rotate credentials.
+
+Citizen Lab reports that the iPhone of Thai opposition leader Natthaphong Ruengpanyawut was infected with a new strain of Paragon spyware built to survive iOS updates and make reinfection easy.
+
+AI security.
+
+A popular community Model Context Protocol server, zotero-mcp-server, which connects AI assistants to the Zotero research library, was compromised on PyPI on Thursday. StepSecurity found two malicious releases built by the project's own release workflow from unsigned commits under the maintainer's account, so they carried valid provenance. Any command, including the server auto-started by an AI client, downloaded a payload on macOS and Windows. PyPI has removed the release, and users should pin the last clean version, listed in the show notes, and rotate credentials if the indicator file in the notes exists. Valid provenance proves where a package was built, not that its code is safe.
+
+GitLab has been shipping hidden instructions for AI coding agents inside issue pages since July, including a pointer to a file on gitlab.com that the company controls. A researcher showed that an agent reading an issue on a self-hosted server could be steered by content outside the organisation's control. GitLab has merged softer wording, but no released version carries it yet. The risk sits in agent harnesses that treat page content as trusted instructions.
+
+Industry and policy.
+
+German police have seized the leak and extortion sites of the Chaos ransomware group, confirming it is run by the same crew previously known as Royal and BlackSuit.
+
+Microsoft has confirmed that some Intune-managed Windows 11 devices cannot sign in with Windows Hello after this month's update, so test before broad rollout.
+
+Outlook and patch priorities.
+
+First, the two IIS fixes and the NemesIIS update, on every internet-facing Windows web server, followed by machine key rotation and a hunt for compromise. Second, Citrix NetScaler, and if you run SharePoint or NetScaler, run Citrix's updated indicator scanner against Google's guidance. Third, FortiGate credential and administrator reviews. Fourth, check developer machines and AI client configurations for the compromised Zotero server. And with fake IT support calls now confirmed inside a state government, remind staff that the help desk will not cold-call them on Teams to ask for screen sharing.
+
+That's U51 for Saturday. Stay safe, and we'll be back tomorrow.
