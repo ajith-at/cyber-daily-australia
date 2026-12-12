@@ -1,0 +1,93 @@
+Good morning from Melbourne. It's Sunday the thirteenth of December, twenty twenty-six, and this is U51 with a Sunday Special.
+
+Today's topic is stolen data and the real risks that follow a breach: fraud, scams and, for some people, physical safety. Many Australians have opened more than one breach notice in the past month, and many of those notices say the same thing: no card details, no passwords. So what is a name, a birth date and a home address worth to a criminal, and why does that data still unlock credit? We'll take it in six parts: the recent breaches, the difference between proving who you are and knowing facts about someone, what happens to data after it's stolen, what the law requires, the stronger options and what governments could do, and finally what you can do this week.
+
+Part one. A season of breach notices.
+
+On the fourth of December, Woolworths told the Australian Securities Exchange that someone had accessed a customer database holding about fourteen million member and customer records. The data includes names, dates of birth, home addresses, email addresses, phone numbers and Everyday Rewards card numbers. Woolworths said card details, bank details and passwords were not affected, and that it was still assessing how many customers were caught up.
+
+Three days later, the ABC reported that a seller using the name KrimCo had advertised a set of ten point three million Woolworths customer records on a cybercrime forum, asking between one hundred thousand and two hundred thousand US dollars for the lot. Woolworths said it had not verified the data.
+
+On the eighth, Woolworths told the market it was investigating a further incident and shut down online shopping. As of Saturday the twelfth, online shopping at Woolworths and BIG W was still shut down with no date for its return, and stores remained open. Woolworths hasn't said whether the two incidents are connected.
+
+Australia Post identified its own incident on the fourth and disclosed it on the eighth. It covers about five million customers, limited to name, address and email, and, according to its chief executive, about three hundred and eighty-eight thousand current and former staff, whose records may include dates of birth and, in some cases, salary details and superannuation fund names.
+
+In recent weeks, PetSure, SEA LIFE Melbourne and Parks Victoria have also disclosed incidents. Coles reported a cyber incident in mid-November, and said it had found no evidence that customer, team or supplier data was compromised.
+
+The national figures point the same way. The privacy regulator, the Office of the Australian Information Commissioner, received six hundred and sixty-seven breach notifications in the first half of this year. A law firm's analysis of the regulator's dashboard found that breaches affecting more than one hundred thousand Australians rose from three to thirteen compared with the previous six months, and that malicious or criminal attacks made up about sixty-five per cent of notifications. Those two figures are the firm's reading of the data rather than the regulator's own headline.
+
+Part two. Proving who you are, versus knowing facts about someone.
+
+Three terms often get blurred, so it helps to separate them. Identity proofing is establishing, once, that a real person is who they claim to be, usually when they open an account. Authentication is proving later that you're the same person who opened it. Authorisation is what that account is then allowed to do.
+
+The weak point is identity proofing. Your name, birth date, address and phone number, and even your licence and passport numbers, are static attributes. They were never secrets. They sit on documents, they're shared with retailers, landlords and utilities, and now they're sold in bulk. Unlike a card, they can't be cancelled. You keep your birth date for life, and most people keep an address for years.
+
+Many of the checks behind a new credit or phone account confirm that a set of details is real and consistent. Does this licence number match this name and birth date on the issuing agency's records? Does this address appear on a credit file? What those checks don't establish on their own is that the person typing the details is the person they belong to. A complete stolen profile can pass a "does this match?" test. That's our analysis, and it's the gap the rest of this episode keeps coming back to.
+
+Other jurisdictions have drawn a line here. The latest US federal digital identity guidelines, from NIST, the US standards body, say agencies and their providers shouldn't use knowledge-based verification, the familiar quiz about past addresses or loan amounts, to verify identity. It's guidance for US government services rather than a general ban, and it's about quiz questions, not about matching a name and birth date against a record. But it shows a standards body concluding that knowing facts about someone is no longer evidence that you are them.
+
+Europe is taking a different route. Under its revised digital identity regulation, every member state must offer citizens a digital identity wallet by the end of this year, so identity can be presented cryptographically rather than recited. Rollout is behind that schedule: according to an independent tracker, no wallet had been certified as of the tenth of December, and several countries are launching next year.
+
+Part three. What happens to your data after a breach.
+
+Stolen data is rarely used on its own. Criminals join fields from several breaches into fuller profiles, a practice known as data enrichment. A loyalty database supplies a birth date and phone number, an older breach supplies a licence number, and another supplies an email address and a password. Each new breach adds to profiles that already exist.
+
+Those profiles are used in three main ways.
+
+The first is targeted scams with accurate detail. Parks Victoria gave a documented example last month. After an incident at its third-party booking provider, some customers received WhatsApp messages containing their name and booking details, asking them to validate the booking through a link. Parks Victoria doesn't use WhatsApp. A generic scam is easy to ignore. A message that knows your name and your camping dates is much harder to dismiss.
+
+The second is account takeover. Where a password has leaked elsewhere and been reused, automated tools try it across banking, retail and government logins. Loyalty points and stored gift cards are attractive targets because they're easy to spend, and often less well protected than a bank account.
+
+The third is new-account fraud: loans, credit cards and phone contracts opened in your name using your details. A variation is synthetic identity fraud, where real details are combined with invented ones to build a person who doesn't exist, which can take longer to detect.
+
+Passport data shows the permanence problem clearly. On the tenth of December, Changi Airport Group in Singapore said attackers had accessed one of its cloud environments, an intrusion detected on the sixth, and taken flight-booking data including passport information for about one point seven million passengers. No card or banking details were taken, and flights weren't affected. It hasn't been disclosed which travel dates are covered, or whether any Australians are among those affected. A card can be reissued in days. A passport number stays the same until the passport is replaced.
+
+Which brings us to physical safety. The privacy regulator lists family violence and physical harm or intimidation among the harms a data breach can cause. The eSafety Commissioner describes doxing, the deliberate exposure of someone's personal details to cause harm, and notes that the information can come from hacked databases. A breach isn't doxing in itself, but its data can become the raw material.
+
+We want to be careful with the evidence here. The documented cases we found involve organisations or insiders disclosing information, not a criminal breach of a company database. In Queensland in twenty twenty-four, a police employee was accused of releasing a domestic violence victim's information to the respondent, who allegedly used it to stalk her. In Victoria, a report commissioned by the Essential Services Commission found that some energy and water companies had inadvertently disclosed survivors' safe addresses. We haven't found a documented case of data stolen in a commercial breach being used that way. But the Woolworths data includes home addresses and phone numbers, and for someone who has moved to get away from a violent partner, an address on a list for sale is a real risk.
+
+Part four. What the law requires, and where it stops.
+
+Start with banks and other lenders covered by anti-money laundering law, overseen by AUSTRAC. The reformed regime took effect for existing reporting businesses on the thirty-first of March this year. Under it, a business must take reasonable steps to establish that a customer is who they claim to be, and verify that using reliable and independent data, scaled to the risk. The old list of approved checks has been replaced by a risk-based test. In short, the law requires reasonable steps to confirm the person is who they say they are, but it doesn't say how. AUSTRAC gives examples, such as comparing a face in person, by video or with biometrics, but presents them as options rather than requirements.
+
+The credit reporting rules give consumers one strong tool: a credit ban. You can ask a credit reporting body to block access to your credit file for twenty-one days, free of charge. It must extend the ban if it believes you have been, or are likely to be, a victim of fraud, and there's no limit on extensions, although an extension may need a police or ReportCyber reference number, or other evidence. The important point is the default. Your credit file is open to lenders unless you act. Nothing locks it automatically after a breach.
+
+Responsible lending law requires lenders to check your finances and whether a loan suits you. It's about affordability, not about proving who you are.
+
+On breaches themselves, an organisation must notify the regulator and affected people as soon as practicable once it believes a breach is likely to cause serious harm, and it has up to thirty days to assess a suspected breach. According to the same law firm's analysis, forty-three per cent of notifications in the first half of this year took more than twenty days to reach the regulator. Proposed reforms include a seventy-two-hour deadline for telling the regulator, and a right to erasure for large digital platforms. Both sit in a draft bill that went to public consultation in August and September, and the government says it remains under further consideration. There's no general right to have a company delete your data today. In twenty twenty-three, Woolworths told CHOICE it may be required to keep some information to meet its legal obligations.
+
+Then there's IDLock. The Attorney-General announced on the seventh of December that a pilot had begun with about a thousand people for six weeks, ahead of a national rollout next year through myGov. It lets people block, unblock and monitor checks on their identity documents, such as passports and driver licences, and be notified when a check happens. It builds on a register set up in twenty twenty-two, which the government says has helped prevent eight hundred and seventy-five thousand identity verification attempts.
+
+It has a clear limit. IDLock covers only checks made through the government's document verification service. Other kinds of identity check won't be blocked or monitored. And the data Woolworths listed as accessed doesn't include licence or passport numbers, so IDLock wouldn't stop a check built on a stolen name, birth date and address. That's our reading, but it shows how much still rests on static details.
+
+Part five. Stronger options, and what governments could do.
+
+Stronger tools already exist. The government's myID reaches its strongest level when you verify an Australian passport and take a selfie, which is compared with the passport photo, along with a check that a live person is present. Reusable digital identity is arriving too. ConnectID, run by Australian Payments Plus, lets customers of CommBank, NAB, ANZ Plus and Westpac share details their bank has already verified. It's accredited by the government, and optional. And from the first of December, private businesses can apply to join the government's Digital ID System. For account access, passkeys replace passwords with a cryptographic key on your device that can't be phished, and confirming a request through a channel the customer already uses adds a second check.
+
+So why aren't these the default? Every added step loses some applicants, and lenders compete on speed. Strong checks cost more per application, older systems weren't built for them, and not everyone has a passport or a smartphone. And when fraud gets through, much of the cost, in time and stress, falls on the person whose identity was used rather than the business that accepted it.
+
+Here are four things governments and regulators could do. This is the show's analysis, not settled policy.
+
+First, stop accepting static details as proof for new credit. Require evidence that the applicant actually holds the document or the identity, such as a face match or a strong digital identity, in the direction the US guidelines have taken.
+
+Second, change the default on credit files: locked unless the consumer opens them, or at least active consent for each application, rather than today's opt-in ban. Scott Pape, the Barefoot Investor, made the same case this week after the Woolworths breach. He's calling for what he names Lock and Alert: a free lock on your credit file that stays on until you lift it, and an instant alert if anyone applies for credit in your name. In the United States, people have been able to freeze their credit files for free since twenty eighteen.
+
+Third, limit how long data is kept. Delete identity document images once a check is done, and purge dormant loyalty and booking records. Data that isn't held can't be stolen.
+
+Fourth, put the cost where the control is. When a lender relies on stolen details, or an organisation loses them, it should carry more of the cost than the victim does. Alongside that, finish IDLock, and widen protection beyond government document checks.
+
+Part six. Five takeaways: what you can do this week.
+
+One. Put a credit ban on with each credit reporting body: Equifax, Experian, which now includes the former illion, and the smaller TaleFin. You can apply to all three, or ask one to pass your request on to the other two. It's free and lasts twenty-one days, and you can extend it if you're at risk of fraud. Ask for the extension a few days before the ban ends.
+
+Two. Switch your important accounts to passkeys where they're offered, or at least use a unique password with an authenticator app rather than text-message codes. A password manager makes that practical. Start with your email, because it can reset almost everything else.
+
+Three. Never validate anything through a link in an unexpected message, however accurate it looks. Scammers may know your name, your address and your booking. Open the app or type the website address yourself.
+
+Four. If a breach notice says a licence or passport number was exposed, ask the issuer about replacing it, and keep an eye on your bank, super, loyalty and myGov accounts. IDLock is coming next year as another layer.
+
+Five. If an exposed address could put you or your family at risk, you can apply to the Australian Electoral Commission to be a silent elector, which hides your address on future public electoral rolls. If your physical safety is at risk, contact the police. If you're worried about your safety, one eight hundred RESPECT is available around the clock on one eight hundred, seven three seven, seven three two. In an emergency, call Triple Zero. For help after identity misuse, IDCARE is an independent national identity and cyber support service, and ReportCyber is the national cybercrime reporting site, though not every report is investigated.
+
+Breaches have become routine, and everything on that list is a response after the fact. The risk only really falls when a name, a birth date and an address stop working as a key to credit. Until then, it's safest to assume your details are already known, and to make them harder to use.
+
+That's the Sunday Special. Every source, the exact laws and guidelines, and the support contacts are in the show notes at u51.org. The daily brief is back tomorrow morning. Thanks for listening to the U51 Cyber and AI Security Botcast. Look after yourselves, and we'll talk on Monday.
