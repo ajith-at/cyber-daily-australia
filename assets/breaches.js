@@ -181,7 +181,9 @@
     var m = {}; ALL.forEach(function (e) { m[e[key]] = (m[e[key]] || 0) + 1; });
     var a = Object.keys(m).map(function (k) { return { label: k, n: m[k] }; });
     a.sort(function (x, y) { return y.n - x.n || x.label.localeCompare(y.label, 'en-AU'); });
-    if (a.length > 8) { var rest = a.slice(7).reduce(function (s, x) { return s + x.n; }, 0); a = a.slice(0, 7); a.push({ label: 'Other', n: rest }); }
+    var other = 0; a = a.filter(function (x) { if (x.label === 'Other') { other += x.n; return false; } return true; });
+    if (a.length > 7) { other += a.slice(7).reduce(function (s, x) { return s + x.n; }, 0); a = a.slice(0, 7); }
+    if (other) a.push({ label: 'Other', n: other });
     return a;
   }
   function hbars(host, items, cls, what) {
