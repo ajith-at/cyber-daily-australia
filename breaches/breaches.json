@@ -514,7 +514,7 @@
    "jurisdiction": "QLD",
    "people_affected": null,
    "people_affected_claimed": null,
-   "affected_note": "about 11,200 documents accessed; three files naming victims identified so far, with about 2,700 Beenleigh Magistrates Court files still being examined; a later ABC report says at least 12 victims or witnesses; no full count of people",
+   "affected_note": "about 11,300 documents accessed (Queensland Government figure; 89 per cent reviewed as of 13 December); three files naming victims identified so far, with about 2,700 Beenleigh Magistrates Court files still being examined; a later ABC report says at least 12 victims or witnesses; no full count of people",
    "data_types": [
     "names",
     "contact details",
@@ -523,7 +523,7 @@
    "attack_vector": "Social engineering",
    "threat_actor": null,
    "status": "confirmed",
-   "summary": "On 9 December a person impersonating IT support on a Microsoft Teams call persuaded a Queensland Department of Justice employee to share their screen and log-in details, and file downloads followed. About 11,200 documents were accessed, including children's and closed court judgments, three files naming victims and some security-guard licence photos. The government is identifying and notifying affected people.",
+   "summary": "On 9 December a person impersonating IT support on a Microsoft Teams call persuaded a Queensland Department of Justice employee to share their screen and log-in details, and file downloads followed. About 11,300 documents were accessed (Queensland Government figure; 89 per cent reviewed as of 13 December), including children's and closed court judgments, three files naming victims and some security-guard licence photos. The government is identifying and notifying affected people.",
    "operational_status": "unknown",
    "operational_note": "Operational impact not reported",
    "operational_as_of": "2026-12-12",
@@ -539,10 +539,15 @@
      "title": "Victims, witnesses confidential information accessed in justice department cyber incident - ABC News",
      "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
      "date": "2026-12-12"
+    },
+    {
+     "title": "Cyber response - Queensland Government",
+     "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+     "date": "2026-12-13"
     }
    ],
    "confidence": "Medium",
-   "last_updated": "2026-12-12"
+   "last_updated": "2026-12-14"
   },
   {
    "id": "2026-12-retail-zoo-boost-juice",
