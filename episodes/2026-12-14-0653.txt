@@ -1,0 +1,59 @@
+Good morning from Melbourne. This is U51, your cyber and AI security brief for Monday the 14th of December, covering the period since Saturday's edition, to 6 am Melbourne time.
+
+Here are the headlines. Monash IVF says stolen patient data has now been published online, and it has won a court injunction to stop it spreading. The NemesIIS flaw in Microsoft's web stack is now being used to deploy ransomware, and Microsoft says an AI agent framework is driving many of the attacks. Maryland has declared a state of emergency over attacks on state systems, as the White House orders federal agencies to map their internet-facing systems within 30 days. HashiCorp has confirmed that customers were affected by the breach of its hosted Terraform service. And analytics company PostHog says an attacker took 329 AI provider keys from its systems.
+
+Monash IVF said on Sunday that it has become one of several Australian organisations whose stolen data has been published online by cybercriminals. The fertility provider has obtained an interim injunction from the New South Wales Supreme Court, and it is urging media organisations, tech platforms and everyone else not to access, publish or share the data or links to it. It warns that third parties who know about the orders risk contempt of court, and it points to the National Office of Cyber Security's advice that looking for or accessing stolen personal information can itself be a criminal offence. The company says it will contact affected patients directly, but the complexity of the data means that will take more time. It has not said how many people are affected, and the figures posted by the extortion group are unverified. Treatment continues as scheduled, and stored eggs, sperm, embryos and ovarian tissue are not affected.
+
+First, a short recap for anyone who skipped the weekend. Saturday's edition led with Microsoft's out-of-band fix for a second exploited flaw in its Internet Information Services web server, and the third alert in two days from the Australian Signals Directorate's Australian Cyber Security Centre, ASD's ACSC. It also covered breaches at David Jones and the Attorney-General's Department's family dispute register, about eleven thousand documents taken from Queensland's justice department after a fake IT support call, and the Czech Interior Ministry pulling its systems offline.
+
+Yesterday's Sunday Special was "Stolen data, real risks: fraud, scams and physical safety after a breach". Its five takeaways were these. Put a free credit ban on with each of the credit reporting bodies, or ask one to pass it on to the others. Use passkeys where they are offered, or a unique password with an authenticator app, starting with your email. Never verify anything through a link in an unexpected message; go to the app or website yourself. If a licence or passport number was exposed, ask the issuer about replacing it, and watch your bank, super, loyalty and myGov accounts. And if an exposed address puts your safety at risk, look at becoming a silent elector, contact police, and use 1800RESPECT or IDCARE for support. The full episode and its sources are on u51.org.
+
+Australian focus.
+
+Queensland's whole-of-government response to the Microsoft web flaws widened over the weekend. TAFE Queensland found a vulnerability on an internet-facing server, took several platforms offline and has applied Microsoft's latest patches, with no evidence that personal information was taken. Transport and Main Roads is applying updates to software used across government services, and the housing department says it has contained a separate threat. Minister Steve Minnikin told reporters on Sunday that attempts against TAFE and Transport on Saturday night were contained with no data lost. On the justice department breach, the Queensland Government's cyber response page, updated on Sunday afternoon, says 89 per cent of the roughly eleven thousand three hundred documents have now been reviewed.
+
+Prime Minister Anthony Albanese, arriving in Miami for the G20, said he would tell the leaders of the major AI companies that they must be "a solution, not an accelerant" to global hacking, pointing to recent incidents in Australia. No agreement or new rule was announced.
+
+Global threats.
+
+The NemesIIS flaw in classic ASP.NET has reached the ransomware stage. Palo Alto Networks' Unit 42 says it saw a single exploit request against a vulnerable Exchange server lead to encryption by the Sorry ransomware family, with no hands-on activity in between; Unit 42 says encryption can begin within seconds. Because Exchange application pools run with the highest local privileges, every stage runs inside Microsoft-signed processes and no ransomware file is written to disk. Separately, Microsoft says attackers used an agentic offensive framework called ARTEX in many of the NemesIIS attacks. On one server, the first command came about a second after the injected code compiled, followed by 21 minutes of automated searching for machine keys and password hashes. To be precise about the agent angle, this is attacker tooling with shell access on servers that were exposed and unpatched; the speed comes from the automation the operators built. The advice is unchanged but more urgent: apply the .NET Framework and IIS updates, reboot, rotate machine keys, and hunt for web shells, because patching does not remove an attacker who is already in.
+
+Principal Financial Group, whose breach we noted last Monday, says customers have now been unable to fully access their retirement accounts for more than a week. Some customer-facing systems are back, but transactions are limited, some insurance claims and cheque payments are delayed, and customers have filed a class action. There is no restoration date.
+
+In the United States, Maryland's governor declared a state of emergency over what he calls a wave of AI-driven cyber incidents, including one that has taken the state's unemployment insurance portal offline. The order calls up National Guard cyber personnel. According to NPR, more than a dozen states have faced possible threats to their unemployment or payroll systems, and the federal Labor Department says it is leading a criminal investigation. The AI attribution is the state's description and has not been independently detailed.
+
+The UK Atomic Energy Authority, the national fusion laboratory, says a cyber incident is contained and a phased recovery is under way. It closed some Microsoft services as a precaution and is working with the UK's National Cyber Security Centre. It has not said what caused the incident.
+
+Microsoft has detailed a Windows backdoor it calls ShadowWraith, which compiles and runs C sharp code sent by its operators in memory, so its behaviour is decided after infection. Microsoft links it, with moderate confidence, to a cluster within the Russian espionage group it calls Secret Blizzard, also known as Turla, targeting networks in Asia, the Middle East and Ukraine.
+
+Volexity reports that the China-linked group it tracks as StormBamboo has used lures about the Nepal-Tibet floods, sent from a compromised Nepali provincial government mailbox, to deliver the Sliver implant to Tibetan organisations.
+
+Fenris Creations, the studio behind EVE Online, says a third party stole an internal credential for its login service and collected account information at scale. Emails, usernames and character names were taken for most accounts, and full names and birth dates for some older ones, linking in-game identities to real people. Passwords and payment details were not involved.
+
+And hardware wallet maker Ledger says Bitcoin Taproot accounts that sent funds using an older version of its Bitcoin app may have exposed their private keys, along with seven other apps built on the same code. Ledger's advice is to update to the fixed version first, then move funds. Ledger counts about one bitcoin in transactions consistent with exploitation; outside firms put the number of emptied wallets much higher, so treat their totals as estimates.
+
+AI security.
+
+PostHog says an attacker chained several bugs between the 6th and 8th of December, starting with its Model Context Protocol server and moving to an old endpoint with an SQL injection flaw. The attacker took 329 third-party AI provider keys that customers or their users had sent to PostHog in plain text, inside traces, chats and queries, and viewed names and emails for 321 customers. The keys have been revoked. The lesson for everyone else is that observability and analytics tools now hold AI prompts, and prompts sometimes hold secrets.
+
+GitHub's advisory database has flagged two malicious Python packages, anthropic-utils and claude-utils, that steal browser data, crypto wallets, SSH keys and credentials when installed. They are lookalikes, not Anthropic's official software development kit. Anyone who installed them should rotate credentials from a clean machine.
+
+Trail of Bits and OpenAI have disclosed five unpatched flaws in orjson, a popular Python JSON library downloaded about eight million times a day. Both teams demonstrated code execution, and the maintainer has not responded since August. The researchers recommend moving to the standard library or another parser.
+
+And FastMCP, a widely used framework for building tools that AI agents can call, has fixed a flaw where local servers accepted requests from any web origin, letting a malicious page reach file, shell or API tools. Update to the fixed version listed in the show notes.
+
+Industry and policy.
+
+The White House has issued a national security memorandum giving federal civilian agencies 30 days to inventory their internet-facing IT and operational technology systems, 90 days to assess the risks, and a prioritised roadmap to remove or replace outdated or end-of-life systems within 12 months, subject to funding, using AI tools where appropriate.
+
+HashiCorp, now part of IBM, says a small subset of customers were affected by the breach of its hosted Terraform service, which remains offline. It has not said what data was accessed. Terraform workspaces can hold state files, provider credentials and tokens, so affected customers should assume rotation is needed.
+
+Cloudflare says it will withdraw its public DNS resolver from Belgium on the 2nd of January, after a Brussels court ordered it to block copyright-infringing sites.
+
+And the US Homeland Security inspector general says CISA deployed untested monitoring tools to 96 federal agencies after an independent testing contract lapsed.
+
+Outlook and patch priorities.
+
+First, NemesIIS and the two IIS fixes on every Windows web, Exchange and SharePoint server, then machine key rotation and a hunt for web shells and ransomware staging. Second, if you use HashiCorp's hosted Terraform, rotate the credentials it held. Third, rotate any AI provider key that has ever appeared in a prompt, trace or log, and check Python environments for orjson, the lookalike packages and old FastMCP releases. The US federal deadline for the exploited Vite flaw falls today. And keep watching the health-sector extortion campaign: another claimed deadline, for aged care provider Estia Health, passed overnight, with no confirmed publication so far.
+
+That's U51 for Monday. Take care this week, and we'll see you tomorrow.
