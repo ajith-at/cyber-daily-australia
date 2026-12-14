@@ -2,6 +2,39 @@
  "updated": "2026-12-15",
  "entries": [
   {
+   "id": "2026-12-acnc-charity-portal",
+   "disclosed": "2026-12-14",
+   "incident_date": "2026-12-02",
+   "organisation": "Australian Charities and Not-for-profits Commission (ACNC Charity Portal)",
+   "sector": "Government",
+   "jurisdiction": "Federal",
+   "people_affected": 352,
+   "people_affected_claimed": null,
+   "affected_note": "352 unique Charity Portal records; first and last name and email address used to log in",
+   "data_types": [
+    "names",
+    "contact details"
+   ],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "The Australian Charities and Not-for-profits Commission (ACNC) said it had identified unauthorised access to log-in information from the ACNC Charity Portal, covering 2 to 5 December 2026, through a third-party service provider. The first and last names and email addresses used to log in were accessed for 352 unique records. The ACNC said no other information was accessed and there was no evidence the information was copied or altered. It contacted those affected and notified the Office of the Australian Information Commissioner.",
+   "operational_status": "unknown",
+   "operational_note": "No operational impact stated",
+   "operational_as_of": "2026-12-14",
+   "logo": "logos/2026-12-acnc-charity-portal.svg",
+   "logo_source": "https://www.acnc.gov.au/themes/custom/acnc/favicon.svg",
+   "sources": [
+    {
+     "title": "Unauthorised access to names and email addresses in 352 ACNC Charity Portal records | ACNC",
+     "url": "https://www.acnc.gov.au/media/news/unauthorised-access-names-and-email-addresses-352-acnc-charity-portal-records",
+     "date": "2026-12-14"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-15"
+  },
+  {
    "id": "2026-12-1bill-origin-energy",
    "disclosed": "2026-12-14",
    "incident_date": null,
@@ -319,21 +352,28 @@
    "jurisdiction": "National",
    "people_affected": 70000,
    "people_affected_claimed": null,
-   "affected_note": "about 70,000 customer and supplier records per Wesfarmers",
+   "affected_note": "about 70,000 customer and supplier records per Wesfarmers in the first disclosure; further customers affected through the e-commerce platforms, number not yet confirmed (14 Dec)",
    "data_types": [
     "names",
-    "contact details"
+    "contact details",
+    "addresses",
+    "purchase history"
    ],
    "attack_vector": "Vulnerability exploitation",
    "threat_actor": null,
    "status": "confirmed",
-   "summary": "Wesfarmers told the ASX that a third party gained unauthorised access to a Bunnings database through a vulnerability in an account-related system. About 70,000 customer and supplier records were accessed, including names, email addresses and some phone numbers. Card details, dates of birth, transaction history and passwords were not accessed.",
+   "summary": "Wesfarmers told the ASX that a third party gained unauthorised access to a Bunnings database through a vulnerability in an account-related system. About 70,000 customer and supplier records were accessed, including names, email addresses and some phone numbers. Card details, dates of birth, transaction history and passwords were not accessed. On 14 December Bunnings said its continuing investigation had identified further unauthorised access to customer information on the e-commerce platforms that process orders through its websites, apps and Bunnings Marketplace in Australia and New Zealand, covering names, addresses, emails, phone numbers and order information, but not dates of birth, passwords or credit card details. It said the incidents involve different systems but appear to share the same root cause, and it was still confirming how many more customers were affected.",
    "operational_status": "no_operational_impact",
    "operational_note": "Bunnings services remain operational",
-   "operational_as_of": "2026-12-10",
+   "operational_as_of": "2026-12-14",
    "logo": null,
    "logo_source": null,
    "sources": [
+    {
+     "title": "Bunnings provides further update on cyber security incident",
+     "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/bunnings-update-on-cyber-security-incident",
+     "date": "2026-12-14"
+    },
     {
      "title": "Notice regarding Bunnings data breach",
      "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach",
@@ -353,10 +393,15 @@
      "title": "Bunnings data breach impacts 70,000 customers and suppliers - iTnews",
      "url": "https://www.itnews.com.au/news/bunnings-data-breach-impacts-70000-customers-and-suppliers-631034",
      "date": "2026-12-10"
+    },
+    {
+     "title": "Bunnings hack hit more systems in eCommerce stack - iTnews",
+     "url": "https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099",
+     "date": "2026-12-14"
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-12"
+   "last_updated": "2026-12-15"
   },
   {
    "id": "2026-12-forhealth-group",
@@ -514,12 +559,12 @@
    "jurisdiction": "VIC",
    "people_affected": null,
    "people_affected_claimed": null,
-   "affected_note": "not disclosed",
+   "affected_note": "not disclosed; Mind says it is working out what information was affected",
    "data_types": [],
    "attack_vector": "Unknown",
    "threat_actor": "2027 Dataleaks (claimed)",
    "status": "investigating",
-   "summary": "The extortion group 2027 Dataleaks listed Mind Australia on its leak site. Mind has issued a notice to service users about a cyber security incident but has not confirmed what data, if any, was taken. Services continue to operate normally.",
+   "summary": "The extortion group 2027 Dataleaks listed Mind Australia on its leak site. On 14 December Mind said its investigation had confirmed some unauthorised access to its systems, and that it was still working out the nature and extent of any information affected. Mind has reported the incident to the Australian Cyber Security Centre and notified the OAIC. Services continue to operate normally.",
    "operational_status": "no_operational_impact",
    "operational_note": "Services operating normally",
    "operational_as_of": "2026-12-10",
@@ -537,8 +582,8 @@
      "date": "2026-12-10"
     }
    ],
-   "confidence": "Medium",
-   "last_updated": "2026-12-12"
+   "confidence": "High",
+   "last_updated": "2026-12-15"
   },
   {
    "id": "2026-12-qld-department-of-justice",
@@ -756,13 +801,18 @@
    "attack_vector": "Unknown",
    "threat_actor": null,
    "status": "confirmed",
-   "summary": "Australia Post said an unauthorised party accessed data on about 5 million customers (names, addresses and emails) and current and former staff, including dates of birth and, for some, salary and superannuation fund details. The attacker reached two pre-production test environments. Banking, card and identity document details were not involved.",
+   "summary": "Australia Post said an unauthorised party accessed data on about 5 million customers (names, addresses and emails) and current and former staff, including dates of birth and, for some, salary and superannuation fund details. The attacker reached two pre-production test environments. Banking, card and identity document details were not involved. On 14 December Australia Post said it was aware of reports that data relating to its customers and current and former team members was being offered for sale online, and that it was continuing to work with regulators, authorities and cyber security experts.",
    "operational_status": "no_operational_impact",
    "operational_note": "Company says operations, products and services were not disrupted",
    "operational_as_of": "2026-12-09",
    "logo": "logos/2026-12-australia-post.png",
    "logo_source": "https://www.auspost.com.au/etc.clientlibs/auspost-aemaacs-program/clientlibs/clientlib-site/resources/images/favicons/apple-touch-icon.png",
    "sources": [
+    {
+     "title": "Cyber security incident | Australia Post (update 14 December 2026)",
+     "url": "https://auspost.com.au/cybersecurityincident",
+     "date": "2026-12-14"
+    },
     {
      "title": "Australia Post statement regarding cyber security incident",
      "url": "https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident",
@@ -785,7 +835,7 @@
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-12"
+   "last_updated": "2026-12-15"
   },
   {
    "id": "2026-12-estia-health",
