@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "entries": [
   {
    "id": "2026-12-1bill-origin-energy",
@@ -1076,11 +1076,16 @@
    "status": "confirmed",
    "summary": "Woolworths Group told the ASX that criminals accessed a customer database, including names, dates of birth, addresses, emails, phones and Everyday Rewards numbers; card, bank and password data were not involved. On 8 December it found further suspicious activity and shut down online shopping and Rewards. A seller, KrimCo, claims 10.3 million records, which Woolworths has not verified.",
    "operational_status": "disrupted",
-   "operational_note": "Online shopping for Woolworths, BIG W and Milkrun shut down since 8 December; stores open; no restore date as of 12 Dec",
-   "operational_as_of": "2026-12-12",
+   "operational_note": "eCommerce for Woolworths, BIG W and Milkrun still closed since 8 Dec; stores open; restoration commenced with no timeline; Everyday Rewards dollars usable in store again; stock availability affected, mainly SE Queensland, Adelaide and metropolitan Melbourne; sales to 13 Dec down about $180 million",
+   "operational_as_of": "2026-12-14",
    "logo": "logos/2026-12-woolworths-group.png",
    "logo_source": "https://www.woolworthsgroup.com.au/etc.clientlibs/wwg/clientlibs/clientlib-site/resources/images/icons/apple-touch-icon.png",
    "sources": [
+    {
+     "title": "Woolworths Group ASX announcement: Further update on criminal cyber incidents",
+     "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf",
+     "date": "2026-12-14"
+    },
     {
      "title": "Woolworths Group statement",
      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
@@ -1113,7 +1118,7 @@
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-12"
+   "last_updated": "2026-12-15"
   },
   {
    "id": "2026-12-albury-wodonga-health",
