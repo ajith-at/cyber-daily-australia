@@ -2,6 +2,41 @@
  "updated": "2026-12-14",
  "entries": [
   {
+   "id": "2026-12-1bill-origin-energy",
+   "disclosed": "2026-12-14",
+   "incident_date": null,
+   "organisation": "1Bill (Origin Energy subsidiary)",
+   "sector": "Energy & Utilities",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "Extent of access and data affected still under investigation; no customer count disclosed",
+   "data_types": [],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "investigating",
+   "summary": "Origin Energy told the ASX on 14 December that unauthorised access to customer systems at 1Bill, its wholly owned household bill-management and utility connection business, was identified through security testing by Origin. 1Bill runs its own standalone app and systems, which were taken offline as a precaution. Origin has notified the Australian Cyber Security Centre, will engage the Office of the Australian Information Commissioner and says there is no evidence of a specific threat to Origin's own systems. This follows Origin's separate July 2026 breach.",
+   "operational_status": "disrupted",
+   "operational_note": "1Bill systems taken offline as a precaution",
+   "operational_as_of": "2026-12-14",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "1Bill investigating cyber security incident - Origin Energy",
+     "url": "https://www.originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident/",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "1Bill investigating cyber security incident - ASX announcement",
+     "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077szg01ttlq1v.pdf",
+     "date": "2026-12-14"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-14"
+  },
+  {
    "id": "2026-12-qrida",
    "disclosed": "2026-12-12",
    "incident_date": "2026-12-12",
