@@ -7011,6 +7011,104 @@
    "confidence": "Medium"
   },
   {
+   "id": "2026-03-wa-unnamed-state-entity-dropbox",
+   "disclosed": "2026-03-09",
+   "incident_date": null,
+   "organisation": "Unnamed Western Australian state entity (third-party Dropbox)",
+   "sector": "Government",
+   "jurisdiction": "WA",
+   "people_affected": 32,
+   "people_affected_claimed": null,
+   "affected_note": "32 individuals, including minors, according to the WA Office of the Auditor General",
+   "data_types": [
+    "personal information",
+    "sensitive information"
+   ],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "The WA Office of the Auditor General reported that an unnamed state entity emailed personal and sensitive information about 32 individuals, including minors, to a third-party service provider, which uploaded it to a Dropbox account that was later compromised. The entity had no data loss prevention controls and had not assessed the provider during onboarding.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-03-09",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Poor WA gov M365 security led to $71k theft and children's data breached",
+     "url": "https://www.itnews.com.au/news/poor-wa-gov-m365-security-led-to-71k-theft-and-childrens-data-breached-624118",
+     "date": "2026-03-09"
+    },
+    {
+     "title": "WA government's Microsoft 365 issues led to $71k being stolen, exposure of child data",
+     "url": "https://www.cyberdaily.au/security/13308-wa-gov-microsoft-365-issues-led-to-71-000-being-stolen-and-exposure-of-child-data",
+     "date": "2026-03-10"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-16"
+  },
+  {
+   "id": "2026-02-esperance-communications",
+   "disclosed": "2026-02-25",
+   "incident_date": "2026-01-30",
+   "organisation": "Esperance Communications",
+   "sector": "Retail",
+   "jurisdiction": "WA",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed",
+   "data_types": [],
+   "attack_vector": "Ransomware",
+   "threat_actor": "Qilin (claimed)",
+   "status": "claimed",
+   "summary": "Qilin listed the Western Australian electronics retailer Esperance Communications on 30 January and shared no detail about the alleged hack. The company did not respond to Cyber Daily.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-02-25",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Exclusive: Qilin ransomware targets quartet of Australian businesses in 1 month",
+     "url": "https://www.cyberdaily.au/security/13262-exclusive-qilin-ransomware-targets-quartet-of-australian-businesses-in-one-month",
+     "date": "2026-02-25"
+    }
+   ],
+   "confidence": "Low",
+   "last_updated": "2026-12-16"
+  },
+  {
+   "id": "2026-02-esperance-metaland",
+   "disclosed": "2026-02-25",
+   "incident_date": "2026-02-21",
+   "organisation": "Esperance Metaland",
+   "sector": "Retail",
+   "jurisdiction": "WA",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; Qilin claimed 14 GB and more than 16,000 files, without evidence",
+   "data_types": [],
+   "attack_vector": "Ransomware",
+   "threat_actor": "Qilin (claimed)",
+   "status": "claimed",
+   "summary": "Qilin listed Esperance Metaland in Western Australia on 21 February and claimed 14 GB and more than 16,000 files, without providing evidence that data was taken. The business did not respond to Cyber Daily.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-02-25",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Exclusive: Qilin ransomware targets quartet of Australian businesses in 1 month",
+     "url": "https://www.cyberdaily.au/security/13262-exclusive-qilin-ransomware-targets-quartet-of-australian-businesses-in-one-month",
+     "date": "2026-02-25"
+    }
+   ],
+   "confidence": "Low",
+   "last_updated": "2026-12-16"
+  },
+  {
    "id": "2026-02-hazeldenes",
    "disclosed": "2026-02-24",
    "incident_date": "2026-02-19",
@@ -7120,6 +7218,41 @@
    "last_updated": "2026-12-12"
   },
   {
+   "id": "2026-02-mount-barker-co-operative",
+   "disclosed": "2026-02-17",
+   "incident_date": "2026-02-11",
+   "organisation": "Mount Barker Co-operative",
+   "sector": "Retail",
+   "jurisdiction": "WA",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; Qilin claimed about 40 GB and 55,361 files",
+   "data_types": [],
+   "attack_vector": "Ransomware",
+   "threat_actor": "Qilin (claimed)",
+   "status": "claimed",
+   "summary": "Qilin listed the Western Australian food co-operative on 11 February and claimed about 40 GB of internal data across 55,361 files, without sharing samples. The co-operative did not respond to Cyber Daily.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-02-17",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Exclusive: Qilin ransomware claims hack of Mount Barker Co-operative",
+     "url": "https://www.cyberdaily.au/security/13221-exclusive-qilin-ransomware-claims-hack-of-mount-barker-co-operative",
+     "date": "2026-02-17"
+    },
+    {
+     "title": "Exclusive: Qilin ransomware targets quartet of Australian businesses in 1 month",
+     "url": "https://www.cyberdaily.au/security/13262-exclusive-qilin-ransomware-targets-quartet-of-australian-businesses-in-one-month",
+     "date": "2026-02-25"
+    }
+   ],
+   "confidence": "Low",
+   "last_updated": "2026-12-16"
+  },
+  {
    "people_affected": null,
    "people_affected_claimed": null,
    "logo": "logos/2026-02-camden-council.png",
@@ -7160,7 +7293,7 @@
    "jurisdiction": "NSW",
    "people_affected": null,
    "people_affected_claimed": 444538,
-   "affected_note": "not confirmed by youX; the attacker claimed 444,538 borrowers",
+   "affected_note": "not confirmed by youX; the attacker claimed 444,538 borrowers; MotorCycle Holdings said customers who financed vehicles through it from July 2023 were potentially affected",
    "data_types": [
     "names",
     "contact details",
@@ -7170,13 +7303,18 @@
    "attack_vector": "Unknown",
    "threat_actor": null,
    "status": "confirmed",
-   "summary": "youX confirmed a threat actor accessed and downloaded personal information from its systems in February. The attacker claimed data on 444,538 borrowers, including addresses, income, debts, government IDs and loan applications; youX did not confirm those figures. Regulator reviews were later closed.",
+   "summary": "youX confirmed a threat actor accessed and downloaded personal information from its systems in February. The attacker claimed data on 444,538 borrowers, including addresses, income, debts, government IDs and loan applications; youX did not confirm those figures. Regulator reviews were later closed. MotorCycle Holdings told the ASX on 18 February that customers who financed a vehicle purchase through it from July 2023 may have been affected, and said it was not aware that any specific customer data had been compromised.",
    "operational_status": "unknown",
    "operational_note": "Not reported",
    "operational_as_of": "2026-02-09",
    "logo": null,
    "logo_source": null,
    "sources": [
+    {
+     "title": "MotorCycle Holdings Limited: youX Data Breach (ASX announcement)",
+     "url": "https://announcements.asx.com.au/asxpdf/20260218/pdf/06wfjs0y3x49dj.pdf",
+     "date": "2026-02-18"
+    },
     {
      "title": "Aussie fintech platform youX confirms data breach as hacker shares massive dataset online - Cyber Daily",
      "url": "https://www.cyberdaily.au/security/13226-aussie-fintech-platform-youx-confirms-data-breach-as-hacker-shares-massive-dataset-online",
@@ -7194,7 +7332,39 @@
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-12"
+   "last_updated": "2026-12-16"
+  },
+  {
+   "id": "2026-02-epworth-healthcare",
+   "disclosed": "2026-02-05",
+   "incident_date": null,
+   "organisation": "Epworth HealthCare",
+   "sector": "Health",
+   "jurisdiction": "VIC",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; 0APT claimed 920 GB of clinical information",
+   "data_types": [
+    "health"
+   ],
+   "attack_vector": "Ransomware",
+   "threat_actor": "0APT (claimed)",
+   "status": "claimed",
+   "summary": "The 0APT group claimed in February to have accessed the patient database of Epworth HealthCare and stolen 920 GB of clinical information, without publishing evidence Cyber Daily could verify. Epworth said there was no verified evidence of any impact to its systems or data, and that specialist partners found no indicators of compromise.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "Epworth said patient care remained fully operational",
+   "operational_as_of": "2026-02-05",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Exclusive: Epworth HealthCare finds no evidence of data breach as hackers allege 920GB stolen in ransomware attack",
+     "url": "https://www.cyberdaily.au/security/13181-exclusive-epworth-healthcare-finds-no-evidence-of-data-breach-as-hackers-allege-920-gigabyte-stolen-in-ransomware-attack",
+     "date": "2026-02-05"
+    }
+   ],
+   "confidence": "Low",
+   "last_updated": "2026-12-16"
   },
   {
    "id": "2026-01-victorian-department-of-education",
@@ -7239,6 +7409,73 @@
    ],
    "confidence": "High",
    "last_updated": "2026-12-12"
+  },
+  {
+   "id": "2026-01-st-josephs-college-echuca",
+   "disclosed": "2026-01-08",
+   "incident_date": "2026-01-05",
+   "organisation": "St Joseph's College Echuca",
+   "sector": "Education",
+   "jurisdiction": "VIC",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed",
+   "data_types": [],
+   "attack_vector": "Ransomware",
+   "threat_actor": "Lynx (claimed)",
+   "status": "claimed",
+   "summary": "Lynx listed St Joseph's College Echuca on 5 January and claimed to have encrypted and breached its network, without providing proof. The college had not responded to Cyber Daily, which said it was unclear whether an incident had occurred.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-01-08",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Exclusive: Victorian Catholic college suffers alleged cyber attack",
+     "url": "https://www.cyberdaily.au/security/13058-exclusive-victorian-catholic-college-suffers-alleged-cyber-attack",
+     "date": "2026-01-08"
+    }
+   ],
+   "confidence": "Low",
+   "last_updated": "2026-12-16"
+  },
+  {
+   "id": "2026-01-laidley-family-doctors",
+   "disclosed": "2026-01-08",
+   "incident_date": null,
+   "organisation": "Laidley Family Doctors",
+   "sector": "Health",
+   "jurisdiction": "QLD",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed",
+   "data_types": [
+    "names",
+    "dates of birth",
+    "addresses",
+    "contact details",
+    "Medicare details",
+    "health"
+   ],
+   "attack_vector": "Ransomware",
+   "threat_actor": "Anubis (claimed)",
+   "status": "claimed",
+   "summary": "Anubis listed Laidley Family Doctors on its leak site and shared data samples that Cyber Daily said included names, dates of birth, addresses, phone numbers, Medicare details and medical history. The practice said it had no comment.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-01-08",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Exclusive: Qld doctor's office allegedly hacked by brutal ransomware gang",
+     "url": "https://www.cyberdaily.au/security/13056-exclusive-qld-doctors-office-allegedly-hacked-by-brutal-ransomware-gang",
+     "date": "2026-01-08"
+    }
+   ],
+   "confidence": "Low",
+   "last_updated": "2026-12-16"
   },
   {
    "id": "2026-01-prosura",
