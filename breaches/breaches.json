@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "entries": [
+  {
+   "id": "2026-12-nib-travel-world-nomads",
+   "disclosed": "2026-12-15",
+   "incident_date": "2026-12-08",
+   "organisation": "nib Travel (World Nomads)",
+   "sector": "Finance & Insurance",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "World Nomads customers; first and last name, date of birth and email address (where supplied); no count disclosed",
+   "data_types": [
+    "names",
+    "dates of birth",
+    "contact details"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "nib says unauthorised access to a nib Travel web service related to previous purchases of World Nomads travel insurance policies was identified on 8 December 2026. The personal information accessed was customers' first and last names, dates of birth and email addresses (where supplied); no banking or credit card details, medical information, travel information or claims information were involved. The affected service was secured and taken offline, and nib says the incident is contained. nib operates certain technology platforms for World Nomads and continues to support the business following its sale on 30 September 2026. nib says the incident does not relate to its private health insurance or NDIS plan management businesses.",
+   "operational_status": "disrupted",
+   "operational_note": "Affected nib Travel web service taken offline",
+   "operational_as_of": "2026-12-15",
+   "logo": "logos/2026-12-nib-travel-world-nomads.svg",
+   "logo_source": "https://static.nib.com.au/images/nib/favicon.svg",
+   "sources": [
+    {
+     "title": "World Nomads Data Breach | nib",
+     "url": "https://www.nib.com.au/wn-data-breach",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Hackers breach NIB travel insurance business, access customer data - Australian Financial Review",
+     "url": "https://www.afr.com/technology/hackers-breach-nib-travel-insurance-business-access-customer-data-20261215-p61mdf",
+     "date": "2026-12-15"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-16"
+  },
   {
    "id": "2026-12-acnc-charity-portal",
    "disclosed": "2026-12-14",
