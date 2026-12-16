@@ -2,6 +2,40 @@
  "updated": "2026-12-16",
  "entries": [
   {
+   "id": "2026-12-origin-energy-customer-portal",
+   "disclosed": "2026-12-16",
+   "incident_date": null,
+   "organisation": "Origin Energy (customer portal)",
+   "sector": "Energy & Utilities",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "number of customers affected and full scope of data accessed still under investigation",
+   "data_types": [
+    "names",
+    "addresses",
+    "contact details"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Origin Energy told the ASX on 16 December that it is investigating unauthorised access to customer information on its online customer portal, identified during security testing. Origin said it believes the information accessed includes names, addresses and telephone numbers, and that this incident is not related to the 1Bill incident announced on 14 December. It said it had identified how the system was accessed and secured it, and that customers can continue to use the portal as normal.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "Origin said customers can continue to use the customer portal and other channels as normal",
+   "operational_as_of": "2026-12-16",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Origin investigating cyber security incident - ASX announcement",
+     "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x5sg0mn48qj.pdf",
+     "date": "2026-12-16"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-16"
+  },
+  {
    "id": "2026-12-nib-travel-world-nomads",
    "disclosed": "2026-12-15",
    "incident_date": "2026-12-08",
