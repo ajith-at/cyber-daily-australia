@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "entries": [
   {
    "id": "2026-12-origin-energy-customer-portal",
@@ -292,6 +292,62 @@
    ],
    "confidence": "Medium",
    "last_updated": "2026-12-16"
+  },
+  {
+   "id": "2026-12-yotpo-australian-retailers",
+   "disclosed": "2026-12-12",
+   "incident_date": null,
+   "organisation": "Yotpo (Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby, Antler)",
+   "sector": "Retail",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; Yotpo has not named affected merchants or published counts",
+   "data_types": [
+    "names",
+    "email addresses",
+    "phone numbers",
+    "postal addresses",
+    "order details"
+   ],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Yotpo, a provider of customer reviews and loyalty programs for online stores, confirmed in a public notice that a third party had obtained unauthorised access to its data, including data from some of its merchants' stores. Australian brands including Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby and Antler told customers by email, as reported by press, that names, email addresses and phone numbers, and for some brands postal addresses and order details, had been accessed. The brands said payment details and passwords were not involved. Yotpo has not named the affected merchants or said how many people were affected, and said on 14 December that the unauthorised access was contained.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "Kathmandu said its retail stores and online sales were unaffected and continued to operate as normal (RNZ, as reported by Tech Business News); Yotpo said its platform and services remain available",
+   "operational_as_of": "2026-12-16",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Notice of Security Incident | Yotpo",
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "Yotpo breach exposes customer data for Rip Curl, Purebaby, Antler, and more - SmartCompany",
+     "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "More Australian brands reveal data breach fears - ABC News Top Stories",
+     "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/more-australian-brands-reveal-data-breach-fears/107507134",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Growing list of Australian retailers including Sportscraft, JAG caught up in Yotpo cyber breach - The West Australian",
+     "url": "https://thewest.com.au/business/retail/popular-clothing-brand-sportscraft-latest-cyber-hack-victim-with-saba-and-alpha-h-also-affected-c-23305205",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Kathmandu and Rip Curl Customers Exposed in Yotpo Data Breach as More Retailers Emerge - Tech Business News",
+     "url": "https://www.techbusinessnews.com.au/news/kathmandu-and-rip-curl-customers-exposed-in-yotpo-data-breach-as-more-retailers-emerge/",
+     "date": "2026-12-16"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-17"
   },
   {
    "id": "2026-12-attorney-generals-department",
