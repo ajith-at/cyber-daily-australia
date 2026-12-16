@@ -42,7 +42,7 @@
     <label>Status<select id=f-status></select></label>
     <button type=button class=bz-btn id=f-reset>Reset</button>
     <div class=bz-sortrow>
-      <label>Sort by<select id=f-sort><option value=date>Disclosed date</option><option value=org>Organisation</option><option value=sector>Sector</option><option value=people>People affected</option><option value=vector>Attack vector</option><option value=status>Status</option></select></label>
+      <label>Sort by<select id=f-sort><option value=date>Date Reported</option><option value=org>Organisation</option><option value=sector>Sector</option><option value=people>People affected</option><option value=vector>Attack vector</option><option value=status>Status</option></select></label>
       <button type=button class=bz-btn id=f-dir>Descending</button>
     </div>
   </form>
@@ -51,8 +51,8 @@
   <section class='card bz-tablewrap' aria-label='Breaches'>
     <table class=bz-table>
       <thead><tr>
-        <th data-col=date aria-sort=none><button type=button data-sort=date>Disclosed</button></th>
         <th data-col=org aria-sort=none><button type=button data-sort=org>Organisation</button></th>
+        <th data-col=date aria-sort=none><button type=button data-sort=date>Date Reported</button></th>
         <th data-col=sector aria-sort=none><button type=button data-sort=sector>Sector</button></th>
         <th data-col=people aria-sort=none class=num><button type=button data-sort=people>People affected</button></th>
         <th data-col=vector aria-sort=none><button type=button data-sort=vector>Attack vector</button></th>

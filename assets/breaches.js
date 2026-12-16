@@ -337,7 +337,7 @@
       var btn = el('button', { type: 'button', class: 'bz-org', 'aria-expanded': isOpen ? 'true' : 'false', 'aria-controls': did }, [el('span', { class: 'chev', 'aria-hidden': 'true' }), el('span', { text: e.org })]);
       var tr = el('tr', { class: 'bz-row' + (e.status === 'claimed' ? ' is-claimed' : '') }, [
         el('td', { 'data-label': 'Organisation' }, [el('div', { class: 'bz-orgline' }, [logo(e, false), btn])].concat(F.impacted ? [el('p', { class: 'bz-opnote' }, [(e.opNote || 'No note.') + ' (as of ' + (e.opAsOf || e.opAsOfRaw ? fmtDate(e.opAsOf, e.opAsOfRaw) : 'unknown') + ')'])] : [])),
-        td('Disclosed', [e.dateP || e.dateRaw ? document.createTextNode(fmtDate(e.dateP, e.dateRaw)) : unk('Unknown')]),
+        td('Date Reported', [e.dateP || e.dateRaw ? document.createTextNode(fmtDate(e.dateP, e.dateRaw)) : unk('Unknown')]),
         td('Sector', [e.sector === 'Unknown' ? unk() : document.createTextNode(e.sector)]),
         td('People affected', [e.people != null ? document.createTextNode(fmtNum(e.people)) : unk('Unknown')].concat(e.claimedPeople != null ? [el('small', { class: 'bz-claimnote', text: 'claimed: ' + fmtNum(e.claimedPeople) })] : []), 'num'),
         td('Attack vector', [e.vector === 'Unknown' ? unk() : document.createTextNode(e.vector)]),
