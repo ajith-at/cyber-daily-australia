@@ -1,0 +1,53 @@
+Good morning from Melbourne. This is U51, the cyber and AI security brief for Thursday the 17th of December, covering the 24 hours to 6 am Melbourne time.
+
+Here are the headlines. Cisco confirms attackers have been exploiting a maximum-severity flaw in its firewall VPN software. CISA has added 21 vulnerabilities to its exploited list in one day, including SAP NetWeaver, FortiWeb and Veeam. Origin Energy, Universal Store and brands using the Yotpo platform join Australia's growing breach list. And Woolworths says online shopping will not return until the new year.
+
+Global threats.
+
+Cisco has disclosed a critical flaw in the VPN web server of its Adaptive Security Appliance and Firepower Threat Defense firewall software, rated 10 out of 10. An unauthenticated attacker can send crafted web requests to run code as root on devices with SSL VPN or remote access client services exposed. Cisco says it became aware of active exploitation in November, and there is no workaround. The flaw was fixed in Cisco's September hardening releases, so devices exploited since November had gone unpatched for months. Cisco also published fixes for four related SSL VPN bugs the same day, and some older release trains will not receive those fixes, so their customers need to migrate. The fixed releases are in the show notes.
+
+CISA, the US Cybersecurity and Infrastructure Security Agency, added 21 entries to its Known Exploited Vulnerabilities catalogue on Wednesday, US time. Most carry a federal deadline of this Saturday, the 19th. Alongside the Cisco flaw, the list includes the SAP NetWeaver login flaw, Fortinet FortiWeb, two Veeam Service Provider Console bugs, F5 BIG-IP, Claris FileMaker Server, Argo CD and the Next.js middleware bypass, plus several older Apple, Apache, Liferay and Zyxel issues. CISA has not said why so many older bugs were added at once. The full list is in the show notes.
+
+SAP NetWeaver is now under attack through a flaw in how it checks single sign-on assertions, rated 10 out of 10. Onapsis reports that attackers began exploiting it in the second week of December, about a month after SAP released its fix in November. Where SAML single sign-on is in use, an unauthenticated attacker can forge a response and log on as any user, including the built-in administrator accounts. SAP says there is no workaround. Organisations that left an exposed system unpatched since November should apply the fix and look for signs of compromise.
+
+Fortinet's FortiWeb web application firewall is being exploited through an authentication bypass disclosed on the 9th of December. Lava Security says a honeypot it put online was attacked on the 15th; the next day an intruder used a planted backdoor administrator account, stole the device configuration and recovered the passwords stored in it within two hours. The flaw is a bypass of an earlier FortiWeb fix exploited as a zero day in October last year. Affected and fixed versions are in the show notes.
+
+Redis's software build pipelines were abused through two engineers' GitHub accounts, according to StepSecurity. On the 14th of December, US time, one account pushed workflows designed to dump secrets into nine Redis repositories, and another triggered a release of a Redis Cloud provider. Secrets within reach included the key that signs Redis's Linux package repository and cloud and package publishing credentials. StepSecurity found no tampered releases as of Wednesday, and Redis had not yet published a statement. Users should pin packages and images to known versions and watch for any signing key change.
+
+ESET has reported a new wiper called RandReaper, written in Rust and designed to destroy data at the firmware level, used in late March against an Israeli construction and device manufacturing company. ESET tracks the activity as Rusty Boots and has not tied it to a known group, though it says it resembles Iran-aligned actors. The firmware component was unsigned, so Secure Boot should block it, and ESET says it is unclear how the wiper actually ran. Hashes are in the show notes.
+
+Australian focus.
+
+Woolworths says its online shopping services will not be restored until the new year. Stores in Australia and New Zealand remain open but are still experiencing gaps in supply, and the company says credit card information was not accessed. Separately, iTnews and the ABC report that a researcher found about three terabytes of allegedly stolen data, mostly from other organisations, including what appeared to be Woolworths records, on a server with no password for several days. Woolworths says the claims are unverified and that it has obtained a court order restricting access to the data.
+
+Origin Energy is investigating unauthorised access to customer information through its online customer portal, found during security testing. It believes names, addresses and phone numbers were accessed, and the number of customers affected is still being worked out. Origin says this is unrelated to the incident at its bill comparison app, 1Bill, disclosed on Monday.
+
+Universal Store, the fashion retailer, told the market an unauthorised party accessed a database containing customer and staff information. It became aware on the 11th of December and has notified the Office of the Australian Information Commissioner and the Australian Cyber Security Centre. It says no payment card or bank details are stored.
+
+A breach at Yotpo, an e-commerce reviews and loyalty platform, is reaching Australian shoppers. Yotpo says a third party accessed its data and that affected stores were notified on the 12th of December. Australian brands reported to be notifying customers include Kathmandu and Rip Curl owner KMD Brands, Saba, Jag, Sportscraft, Alpha-H, Purebaby and Antler, according to customer emails reported by the press. Yotpo itself has not named the brands. Exposed data may include names, email addresses and phone numbers, and in some cases postal addresses and order details. Several Australian retailers use the Yotpo service, and other brands that use Yotpo may also be notifying customers, so treat unexpected emails that mention real orders with caution.
+
+Several police services have taken online portals offline as a precaution. NSW Police has suspended its Community and GunSafe portals while it works with a technology vendor, and the Australian Federal Police has suspended online crime reporting for ACT Policing. Both describe the move as precautionary, and neither has reported a confirmed breach.
+
+On yesterday's Austin Health story, The Age reports that six Victorian public health services were targeted in recent weeks by attackers posing as IT support, often through Microsoft Teams, who persuaded staff to install legitimate remote access tools. St Vincent's Hospital Melbourne has publicly confirmed a data breach, which it says is part of a broader campaign targeting Victorian health services. Reuters reports the Prime Minister said possible links to criminal groups are being investigated, with a leaders' meeting planned for next week.
+
+AI security.
+
+Hive Pro reports that the VMware vCenter authentication bypass we covered yesterday was exploited in an AI-assisted attack. According to SecurityWeek's account of that research, an unattributed attacker took a public proof of concept, removed its safety checks and used AI assistance to turn it into a working attack less than a week after disclosure. Treat the attribution to AI tooling as the researchers' assessment.
+
+Upwind and Endor Labs describe a prompt injection flaw in ARTEX, an open-source AI penetration testing agent. A malicious website being scanned could plant instructions that made the agent run shell commands, giving access to other engagements' credentials. Users should update to the fixed release listed in the show notes. That's a useful reminder that AI agents which read untrusted web content and can run commands need tight limits on what their tools can do.
+
+US insurer Allstate told the US Securities and Exchange Commission that suspicious activity it identified from the 18th of November is now believed to have been AI-driven cyberattacks. It took some applications offline, disrupting service and sales. The filing does not explain the basis for the AI label or say what data, if any, was taken.
+
+Okta has fixed an indirect prompt injection flaw in its open-source server that connects AI assistants to Okta. Text planted in system log fields, such as a browser identifier, could be treated as instructions when an administrator asked the assistant to query the logs, and in older versions some actions could run without explicit confirmation. Update to the fixed version listed in the show notes.
+
+Industry and strategy.
+
+Google has announced Gemini Titanium, a frontier cyber defence model available only to vetted partners such as critical infrastructure operators and allied governments. Google reports it found more than 100 previously unknown flaws in a 48-hour test. Those figures are Google's own and have not been independently tested.
+
+In Australia, the Communications and Media Authority has fined Optus 633,600 dollars for failing on 54 occasions to give extra fraud protections to customers identified as being at risk of fraud. Those customers reported combined losses of about 115 thousand dollars. Separately, the regulator found Optus could not produce records showing it had properly checked customer identity for 47 high-risk transactions.
+
+Outlook.
+
+Patch priorities for the next two days: Cisco firewall VPN services, SAP NetWeaver single sign-on, FortiWeb and Veeam Service Provider Console, all exploited and on a Saturday federal deadline. FortiWeb owners should also hunt for unknown administrator accounts and rotate stored credentials. Australian organisations should expect more phishing that uses data from the Woolworths, Origin and Yotpo incidents, and should keep tightening help desk and Teams identity checks. More disclosures from Australian companies are likely before the holidays.
+
+That's U51 for Thursday. Links and full version details are in the show notes at u51.org. We'll be back tomorrow.
