@@ -2,6 +2,36 @@
  "updated": "2026-12-17",
  "entries": [
   {
+   "id": "2026-12-ms-plus-funraisin",
+   "disclosed": "2026-12-17",
+   "incident_date": null,
+   "organisation": "MS Plus (Funraisin fundraising platform)",
+   "sector": "Not-for-profit",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "17 MS Gong Ride supporters identified as potentially affected; access to personal or payment information not confirmed",
+   "data_types": [],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "investigating",
+   "summary": "MS Plus said on 17 December that Funraisin, the external platform used for some of its fundraising, confirmed unauthorised changes were made to software processing online donations through a donation page associated with the MS Gong Ride. Seventeen supporters who made transactions between 20 and 29 November and between 3 and 5 December 2026 were identified as potentially affected and are being contacted. Funraisin has not confirmed that supporters' personal or payment information was accessed or misused, but MS Plus said this cannot be ruled out. MS Plus said there is no evidence its own systems were compromised, and Funraisin has notified the OAIC.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-17",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "MS Plus responds to cybersecurity incident involving third-party fundraising platform - MS Plus",
+     "url": "https://www.msplus.org.au/funraisin",
+     "date": "2026-12-17"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-17"
+  },
+  {
    "id": "2026-12-origin-energy-customer-portal",
    "disclosed": "2026-12-16",
    "incident_date": null,
@@ -41,6 +71,244 @@
    "last_updated": "2026-12-16"
   },
   {
+   "id": "2026-12-australian-unions-membership-provider",
+   "disclosed": "2026-12-16",
+   "incident_date": "2026-12-08",
+   "organisation": "Australian unions (CPSU, MEAA, Professionals Australia, Australian Services Union)",
+   "sector": "Not-for-profit",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; The Canberra Times reports at least four unions have reported active hacks",
+   "data_types": [
+    "names",
+    "phone numbers",
+    "email addresses"
+   ],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "The Community and Public Sector Union (CPSU) said an external technology provider's tool, which connects some of its information systems with Microsoft 365, was used by an unauthorised party to access a limited part of the CPSU's internal systems between 8 and 11 December. It said the member information involved appears limited to first and last names, phone numbers and email addresses, with other details possibly involved in a small number of cases, and that its iMIS membership system and member financial details were not accessed. The Media, Entertainment and Arts Alliance (MEAA) told members on 16 December that compromised data appears to include some member details, and said its membership database and portals were not impacted. Professionals Australia said documents in its Microsoft 365 were accessed and some files may have been downloaded, and is still determining whether members' personal information is involved. The Canberra Times reported that the Australian Services Union was also affected, with names, email addresses and phone numbers compromised, and linked the wider incident to the iMIS membership platform used by 21 unions.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-17",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Cyber incident affecting the CPSU - Community and Public Sector Union",
+     "url": "https://www.cpsu.org.au/CPSU/Content/Info_pages/Cyber_incident_affecting_the_CPSU.aspx",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Exclusive: MEAA confirms cyber incident impacting technology provider, 'some member details' affected - Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/14601-exclusive-meaa-confirms-cyber-incident-impacting-technology-provider-some-member-details-impacted",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Exclusive: STEM union Professionals Australia informs members of data breach - Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Public servants' details exposed in Australian union hack - The Canberra Times",
+     "url": "https://www.canberratimes.com.au/story/9410896/public-servants-details-exposed-in-australian-union-hack/",
+     "date": "2026-12-17"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-17"
+  },
+  {
+   "id": "2026-12-universal-store",
+   "disclosed": "2026-12-16",
+   "incident_date": "2026-12-11",
+   "organisation": "Universal Store",
+   "sector": "Retail",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; customers and current and former team members contacted",
+   "data_types": [
+    "names",
+    "addresses",
+    "phone numbers",
+    "order details"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Universal Store Holdings told the ASX on 16 December that on 11 December it became aware that an unauthorised external party had gained access to a database containing customer and team member personal information. Its website notice says the customer information involved appears limited to names and addresses, items ordered and the phone number provided for delivery, and that Universal Store does not store customer payment card or bank account details. It is contacting impacted customers and team members and has notified the OAIC and the ACSC. Stores and online channels are trading as normal.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "Universal Store said its stores and online channels are trading as normal and online orders are being fulfilled",
+   "operational_as_of": "2026-12-16",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "UNI provides update on data breach - ASX announcement, Universal Store Holdings",
+     "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x8bsmj63kjp.pdf",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Cyber Security Notice - Universal Store",
+     "url": "https://www.universalstore.com/pages/cyber-security-notice",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Universal Store among the growing list of retailers hit by data breaches - Inside Retail",
+     "url": "https://insideretail.com.au/digital/security/universal-store-among-the-growing-list-of-retailers-hit-by-data-breaches-202612",
+     "date": "2026-12-16"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-17"
+  },
+  {
+   "id": "2026-12-alliance-aviation",
+   "disclosed": "2026-12-16",
+   "incident_date": "2026-12-14",
+   "organisation": "Alliance Aviation Services (Alliance Airlines)",
+   "sector": "Transport & Logistics",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "a small amount of employee, former employee and contractor personal information; number not disclosed",
+   "data_types": [
+    "employee personal information"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Alliance Aviation Services told the ASX on 16 December that it is investigating a cyber security incident it became aware of on 14 December. It said investigations to date indicate the affected data is limited to a small amount of employee, former employee and contractor personal information, and commercial data, and that it has not identified any impact to customer personal information or access to passenger or client data. Alliance said aircraft operations, flight safety systems and operational capabilities remain secure and unaffected, and notified the ACSC.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "Alliance said aircraft operations, flight safety systems and operational capabilities remain secure and unaffected",
+   "operational_as_of": "2026-12-16",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Alliance investigating cyber security incident - ASX announcement, Alliance Aviation Services",
+     "url": "https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03175391-2A1717289",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Alliance Airlines staff and commercial data stolen in cyber attack - Australian Aviation",
+     "url": "https://australianaviation.com.au/2026/12/alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack/",
+     "date": "2026-12-17"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-17"
+  },
+  {
+   "id": "2026-12-corrective-services-nsw-just-connect",
+   "disclosed": "2026-12-16",
+   "incident_date": null,
+   "organisation": "Corrective Services NSW (Just Connect)",
+   "sector": "Government",
+   "jurisdiction": "NSW",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "approximately 550,000 unique records may have been compromised; this does not necessarily represent the number of individuals",
+   "data_types": [
+    "offender records",
+    "identification numbers"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "The NSW Minister for Corrections said on 16 December that a cyber security incident involving Corrective Services NSW's Just Connect online system, used to arrange visits and appointments at correctional centres, involved unauthorised access to information relating to current and former offenders. Initial investigations indicate approximately 550,000 unique records may have been compromised, which does not necessarily represent the number of individuals. The Minister said no visitor, victim or staff information was compromised and there was no indication personal residential addresses were accessed. The system was taken offline and is back online with the affected elements disabled. Cyber Security NSW declared a major cyber incident.",
+   "operational_status": "partially_restored",
+   "operational_note": "Just Connect is back online with the system elements involved in the breach disabled",
+   "operational_as_of": "2026-12-16",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Corrective Services NSW cyber security update - NSW Government",
+     "url": "https://www.nsw.gov.au/ministerial-releases/corrective-services-nsw-cyber-security-update",
+     "date": "2026-12-16"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-17"
+  },
+  {
+   "id": "2026-12-sheet-society",
+   "disclosed": "2026-12-16",
+   "incident_date": null,
+   "organisation": "Sheet Society",
+   "sector": "Retail",
+   "jurisdiction": "VIC",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed",
+   "data_types": [
+    "names",
+    "phone numbers",
+    "email addresses"
+   ],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Sheet Society, a Melbourne bedding brand, told customers that the third-party platform it uses to collect customer reviews was involved in a breach, and that it had confirmed some of their personal information was involved, with names, phone numbers and email addresses at risk, as reported by Nine.com.au. It said payment details, passwords and addresses were not involved, and that its website, systems and stores were not affected. The Nightly reported that Sheet Society was caught up in the Yotpo breach.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "Sheet Society said its website, systems and stores were not affected",
+   "operational_as_of": "2026-12-16",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Woolworths and cyberhack live updates: Popular Aussie bedding brand alerts customers of breach - Nine.com.au",
+     "url": "https://www.nine.com.au/australia-news/live-updates-the-latest-on-the-cyberattack-hacking-crisis-hitting-australia-20261216-p61mrq.html",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Listed: Every Australian business hacked in the last six months - The Nightly",
+     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+     "date": "2026-12-16"
+    }
+   ],
+   "confidence": "Medium",
+   "last_updated": "2026-12-17"
+  },
+  {
+   "id": "2026-12-nsw-police-third-party-provider",
+   "disclosed": "2026-12-16",
+   "incident_date": "2026-12-13",
+   "organisation": "NSW Police Force (third-party service provider)",
+   "sector": "Government",
+   "jurisdiction": "NSW",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed",
+   "data_types": [],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "investigating",
+   "summary": "NSW Police said its Cybercrime Squad was alerted on 13 December to an alleged data breach of a third-party service provider accessible on the NSW Police Force website, and that initial investigations indicate the details accessed relate to insurance matters. On 16 December it temporarily took the NSWPF Community Portal and GunSafe Portal offline as a precautionary security measure, affecting services including police checks, firearms licensing and online sexual assault reporting. Police said they found no evidence of any further data exfiltration from its COPS operational database. Whether personal information was involved has not been confirmed.",
+   "operational_status": "disrupted",
+   "operational_note": "Community Portal and GunSafe Portal taken offline on 16 December as a precaution; to be restored after security assurance",
+   "operational_as_of": "2026-12-16",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "NSW Police confirms third-party data breach impacting 'insurance matters' - Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/14597-nsw-police-confirms-third-party-data-breach-impacting-insurance-matters",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "NSW Police, ACT Police take online reporting services offline - iTnews",
+     "url": "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172",
+     "date": "2026-12-16"
+    }
+   ],
+   "confidence": "Medium",
+   "last_updated": "2026-12-17"
+  },
+  {
    "id": "2026-12-nib-travel-world-nomads",
    "disclosed": "2026-12-15",
    "incident_date": "2026-12-08",
@@ -78,6 +346,91 @@
    ],
    "confidence": "High",
    "last_updated": "2026-12-16"
+  },
+  {
+   "id": "2026-12-legal-aid-nsw",
+   "disclosed": "2026-12-15",
+   "incident_date": "2026-12-14",
+   "organisation": "Legal Aid NSW",
+   "sector": "Legal & Professional Services",
+   "jurisdiction": "NSW",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; Legal Aid NSW is contacting people as it confirms whose information was affected",
+   "data_types": [
+    "documents"
+   ],
+   "attack_vector": "Social engineering",
+   "threat_actor": "2027 Dataleaks (claimed)",
+   "status": "confirmed",
+   "summary": "Legal Aid NSW said a cyber security incident resulted in a data breach after a staff member responded to a voice phishing call from someone impersonating an ICT help desk, giving the attacker remote access. Its chief executive said the incident resulted in unauthorised access to documents on Legal Aid NSW computers, but she could not say what information was accessed. Legal Aid NSW is contacting affected people directly, and the incident is under police investigation and was declared a major incident by the NSW Chief Cyber Security Officer. On 17 December the extortion group 2027 Dataleaks claimed responsibility and said it held a 6,763-file archive including client, trust-payment and family law records; Legal Aid NSW has not confirmed those claims.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "Legal Aid NSW said there were no system outages as a result of the incident",
+   "operational_as_of": "2026-12-16",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Cyber security incident - December 2026 - Legal Aid NSW",
+     "url": "https://www.legalaid.nsw.gov.au/about-us/news/other-news/cyber-security-incident-december-2026",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Authorities say AI being weaponised by hackers amid spate of cyber attacks in NSW - ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Exclusive: 2027 Dataleaks claims Legal Aid NSW hack, family law case data allegedly compromised - Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/14609-exclusive-2027-dataleaks-claims-legal-aid-nsw-hack-family-law-case-data-allegedly-compromised",
+     "date": "2026-12-17"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-17"
+  },
+  {
+   "id": "2026-12-tafe-nsw",
+   "disclosed": "2026-12-15",
+   "incident_date": null,
+   "organisation": "TAFE NSW",
+   "sector": "Education",
+   "jurisdiction": "NSW",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "about 1,600 students and staff, according to reports",
+   "data_types": [
+    "email addresses",
+    "user IDs"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "The NSW Minister for Skills, TAFE and Tertiary Education said on 15 December that a cyber security incident at TAFE NSW involved unauthorised access to limited student and staff information, and that at this stage there is no evidence any data has been taken from TAFE NSW systems. Reports say the information was email addresses and user IDs of about 1,600 students and staff. TAFE NSW notified the NSW Privacy Commissioner and affected individuals and is working with Cyber Security NSW.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-15",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "TAFE NSW Cyber Security Update - NSW Government",
+     "url": "https://www.nsw.gov.au/ministerial-releases/tafe-nsw-cyber-security-update",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "TAFE NSW says student and staff data breached in cyber security incident - Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/14598-tafe-nsw-says-student-and-staff-data-breached-in-cyber-security-incident",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Cyber security incidents hit Legal Aid NSW, TAFE and a NSW Police website - ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
+     "date": "2026-12-15"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-17"
   },
   {
    "id": "2026-12-acnc-charity-portal",
@@ -297,7 +650,7 @@
    "id": "2026-12-yotpo-australian-retailers",
    "disclosed": "2026-12-12",
    "incident_date": null,
-   "organisation": "Yotpo (Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby, Antler)",
+   "organisation": "Yotpo (Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby, Antler, David Jones, Decjuba, LSKD, P.E. Nation, Quad Lock, Volcom, MX Store, Huxbaby, Kikki.K, Mode Mischief, Selfie Leslie)",
    "sector": "Retail",
    "jurisdiction": "National",
    "people_affected": null,
@@ -313,7 +666,7 @@
    "attack_vector": "Third-party/supply chain",
    "threat_actor": null,
    "status": "confirmed",
-   "summary": "Yotpo, a provider of customer reviews and loyalty programs for online stores, confirmed in a public notice that a third party had obtained unauthorised access to its data, including data from some of its merchants' stores. Australian brands including Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby and Antler told customers by email, as reported by press, that names, email addresses and phone numbers, and for some brands postal addresses and order details, had been accessed. The brands said payment details and passwords were not involved. Yotpo has not named the affected merchants or said how many people were affected, and said on 14 December that the unauthorised access was contained.",
+   "summary": "Yotpo, a provider of customer reviews and loyalty programs for online stores, confirmed in a public notice that a third party had obtained unauthorised access to its data, including data from some of its merchants' stores. Australian brands including Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby and Antler told customers by email, as reported by press, that names, email addresses and phone numbers, and for some brands postal addresses and order details, had been accessed. By 17 December ABC News and SmartCompany listed further affected Australian brands, including David Jones, Decjuba, LSKD, P.E. Nation, Quad Lock, Volcom, MX Store, Huxbaby, Kikki.K, Mode Mischief and Selfie Leslie. David Jones's Yotpo exposure is separate from the breach of its own Rewards customer information system disclosed on 11 December. The brands said payment details and passwords were not involved. Yotpo has not named the affected merchants or said how many people were affected, and said on 14 December that the unauthorised access was contained.",
    "operational_status": "no_operational_impact",
    "operational_note": "Kathmandu said its retail stores and online sales were unaffected and continued to operate as normal (RNZ, as reported by Tech Business News); Yotpo said its platform and services remain available",
    "operational_as_of": "2026-12-16",
@@ -343,6 +696,16 @@
     {
      "title": "Kathmandu and Rip Curl Customers Exposed in Yotpo Data Breach as More Retailers Emerge - Tech Business News",
      "url": "https://www.techbusinessnews.com.au/news/kathmandu-and-rip-curl-customers-exposed-in-yotpo-data-breach-as-more-retailers-emerge/",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Yotpo data breach hits Australian major retailers. Here's what you should know - ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Woolworths and cyberhack live updates: Decjuba, P.E Nation and Sheet Society alerts - Nine.com.au",
+     "url": "https://www.nine.com.au/australia-news/live-updates-the-latest-on-the-cyberattack-hacking-crisis-hitting-australia-20261216-p61mrq.html",
      "date": "2026-12-16"
     }
    ],
