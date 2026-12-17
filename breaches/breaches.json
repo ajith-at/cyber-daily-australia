@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "entries": [
+  {
+   "id": "2026-12-isentia",
+   "disclosed": "2026-12-17",
+   "incident_date": null,
+   "organisation": "Isentia",
+   "sector": "Other",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; Isentia said it does not yet know whether any client information was accessed",
+   "data_types": [],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "investigating",
+   "summary": "Isentia, an Australian media intelligence firm, told clients by email on 17 December 2026 that it had identified unauthorised access to its systems and had taken the Isentia platform offline while it investigates, as reported by Mumbrella. Isentia said the investigation was at an early stage and that it did not yet know whether any client information was accessed, and that it would restore services only when confident they are secure.",
+   "operational_status": "disrupted",
+   "operational_note": "Isentia platform taken offline until further notice",
+   "operational_as_of": "2026-12-17",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Isentia shuts down platform after cyber breach - Mumbrella",
+     "url": "https://mumbrella.com.au/isentia-shuts-down-platform-after-cyber-breach-948719",
+     "date": "2026-12-17"
+    }
+   ],
+   "confidence": "Medium",
+   "last_updated": "2026-12-18"
+  },
+  {
+   "id": "2026-12-klevo-fly-wallet",
+   "disclosed": "2026-12-17",
+   "incident_date": null,
+   "organisation": "Klevo Group (Fly Wallet)",
+   "sector": "Finance & Insurance",
+   "jurisdiction": "NSW",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "contact details and card tokens of approximately 1,800 Australian customers may have been exposed",
+   "data_types": [
+    "contact details",
+    "card tokens"
+   ],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "investigating",
+   "summary": "Klevo Group told the ASX on 17 December 2026 that a potential data breach at a third-party service provider to its subsidiary Fly Wallet may have exposed contact details and card tokens of approximately 1,800 customers in Australia. Klevo said the affected card tokens had been replaced, that no card numbers, PINs, passwords or identity documents were involved, and that the systems of Klevo and Fly Wallet were not affected. Affected customers and the relevant regulator were notified, and Fly Wallet's card programmes continue to operate as normal.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "Klevo said Fly Wallet's card programmes continue to operate as normal",
+   "operational_as_of": "2026-12-17",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Notification of potential data breach - Klevo Group ASX announcement",
+     "url": "https://announcements.asx.com.au/asxpdf/20261217/pdf/077zb8s4fbchtb.pdf",
+     "date": "2026-12-17"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-18"
+  },
   {
    "id": "2026-12-ms-plus-funraisin",
    "disclosed": "2026-12-17",
@@ -74,7 +137,7 @@
    "id": "2026-12-australian-unions-membership-provider",
    "disclosed": "2026-12-16",
    "incident_date": "2026-12-08",
-   "organisation": "Australian unions (CPSU, MEAA, Professionals Australia, Australian Services Union)",
+   "organisation": "Australian unions (CPSU, MEAA, Professionals Australia, Australian Services Union, ANMF WA)",
    "sector": "Not-for-profit",
    "jurisdiction": "National",
    "people_affected": null,
@@ -88,7 +151,7 @@
    "attack_vector": "Third-party/supply chain",
    "threat_actor": null,
    "status": "confirmed",
-   "summary": "The Community and Public Sector Union (CPSU) said an external technology provider's tool, which connects some of its information systems with Microsoft 365, was used by an unauthorised party to access a limited part of the CPSU's internal systems between 8 and 11 December. It said the member information involved appears limited to first and last names, phone numbers and email addresses, with other details possibly involved in a small number of cases, and that its iMIS membership system and member financial details were not accessed. The Media, Entertainment and Arts Alliance (MEAA) told members on 16 December that compromised data appears to include some member details, and said its membership database and portals were not impacted. Professionals Australia said documents in its Microsoft 365 were accessed and some files may have been downloaded, and is still determining whether members' personal information is involved. The Canberra Times reported that the Australian Services Union was also affected, with names, email addresses and phone numbers compromised, and linked the wider incident to the iMIS membership platform used by 21 unions.",
+   "summary": "The Community and Public Sector Union (CPSU) said an external technology provider's tool, which connects some of its information systems with Microsoft 365, was used by an unauthorised party to access a limited part of the CPSU's internal systems between 8 and 11 December. It said the member information involved appears limited to first and last names, phone numbers and email addresses, with other details possibly involved in a small number of cases, and that its iMIS membership system and member financial details were not accessed. The Media, Entertainment and Arts Alliance (MEAA) told members on 16 December that compromised data appears to include some member details, and said its membership database and portals were not impacted. Professionals Australia said documents in its Microsoft 365 were accessed and some files may have been downloaded, and is still determining whether members' personal information is involved. The Canberra Times reported that the Australian Services Union was also affected, with names, email addresses and phone numbers compromised, and linked the wider incident to the iMIS membership platform used by 21 unions. The Canberra Times reported that the Western Australian branch of the Australian Nursing and Midwifery Federation warned its members to update passwords and watch for unauthorised bank transactions, and that parts of the Union Innovation Hub's iMIS service would remain suspended until it was safe to restore them.",
    "operational_status": "unknown",
    "operational_note": "Not reported",
    "operational_as_of": "2026-12-17",
@@ -117,7 +180,7 @@
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-17"
+   "last_updated": "2026-12-18"
   },
   {
    "id": "2026-12-universal-store",
@@ -650,7 +713,7 @@
    "id": "2026-12-yotpo-australian-retailers",
    "disclosed": "2026-12-12",
    "incident_date": null,
-   "organisation": "Yotpo (Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby, Antler, David Jones, Decjuba, LSKD, P.E. Nation, Quad Lock, Volcom, MX Store, Huxbaby, Kikki.K, Mode Mischief, Selfie Leslie)",
+   "organisation": "Yotpo (Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby, Antler, David Jones, Decjuba, LSKD, P.E. Nation, Quad Lock, Volcom, MX Store, Huxbaby, Kikki.K, Mode Mischief, Selfie Leslie, Bonds, Pushys, Muscle Nation)",
    "sector": "Retail",
    "jurisdiction": "National",
    "people_affected": null,
@@ -666,7 +729,7 @@
    "attack_vector": "Third-party/supply chain",
    "threat_actor": null,
    "status": "confirmed",
-   "summary": "Yotpo, a provider of customer reviews and loyalty programs for online stores, confirmed in a public notice that a third party had obtained unauthorised access to its data, including data from some of its merchants' stores. Australian brands including Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby and Antler told customers by email, as reported by press, that names, email addresses and phone numbers, and for some brands postal addresses and order details, had been accessed. By 17 December ABC News and SmartCompany listed further affected Australian brands, including David Jones, Decjuba, LSKD, P.E. Nation, Quad Lock, Volcom, MX Store, Huxbaby, Kikki.K, Mode Mischief and Selfie Leslie. David Jones's Yotpo exposure is separate from the breach of its own Rewards customer information system disclosed on 11 December. The brands said payment details and passwords were not involved. Yotpo has not named the affected merchants or said how many people were affected, and said on 14 December that the unauthorised access was contained.",
+   "summary": "Yotpo, a provider of customer reviews and loyalty programs for online stores, confirmed in a public notice that a third party had obtained unauthorised access to its data, including data from some of its merchants' stores. Australian brands including Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby and Antler told customers by email, as reported by press, that names, email addresses and phone numbers, and for some brands postal addresses and order details, had been accessed. By 17 December ABC News and SmartCompany listed further affected Australian brands, including David Jones, Decjuba, LSKD, P.E. Nation, Quad Lock, Volcom, MX Store, Huxbaby, Kikki.K, Mode Mischief and Selfie Leslie. ABC News, in an article updated on 18 December, also listed Bonds, Pushys, Independence Australia, Aje, Mingle and Muscle Nation among affected brands, and quoted an email to affected Bonds customers saying names, email addresses and phone numbers were included and that Bonds' own systems were not affected. SBS News listed Muscle Nation among the Australian brands identified. SmartCompany reported that Pushys told some customers their historic data was exposed, although Pushys said it had stopped using Yotpo before the leak. David Jones's Yotpo exposure is separate from the breach of its own Rewards customer information system disclosed on 11 December. The brands said payment details and passwords were not involved. Yotpo has not named the affected merchants or said how many people were affected, and said on 14 December that the unauthorised access was contained.",
    "operational_status": "no_operational_impact",
    "operational_note": "Kathmandu said its retail stores and online sales were unaffected and continued to operate as normal (RNZ, as reported by Tech Business News); Yotpo said its platform and services remain available",
    "operational_as_of": "2026-12-16",
@@ -707,10 +770,15 @@
      "title": "Woolworths and cyberhack live updates: Decjuba, P.E Nation and Sheet Society alerts - Nine.com.au",
      "url": "https://www.nine.com.au/australia-news/live-updates-the-latest-on-the-cyberattack-hacking-crisis-hitting-australia-20261216-p61mrq.html",
      "date": "2026-12-16"
+    },
+    {
+     "title": "What is Yotpo and why are Australians receiving data breach alerts? - SBS News",
+     "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd",
+     "date": "2026-12-17"
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-17"
+   "last_updated": "2026-12-18"
   },
   {
    "id": "2026-12-attorney-generals-department",
@@ -1795,8 +1863,8 @@
    "status": "confirmed",
    "summary": "Woolworths Group told the ASX that criminals accessed a customer database, including names, dates of birth, addresses, emails, phones and Everyday Rewards numbers; card, bank and password data were not involved. On 8 December it found further suspicious activity and shut down online shopping and Rewards. A seller, KrimCo, claims 10.3 million records, which Woolworths has not verified.",
    "operational_status": "disrupted",
-   "operational_note": "eCommerce for Woolworths, BIG W and Milkrun still closed since 8 Dec; stores open; restoration commenced with no timeline; Everyday Rewards dollars usable in store again; stock availability affected, mainly SE Queensland, Adelaide and metropolitan Melbourne; sales to 13 Dec down about $180 million",
-   "operational_as_of": "2026-12-14",
+   "operational_note": "eCommerce for Woolworths, BIG W and Milkrun still closed since 8 Dec; stores open; on 17 Dec CEO Amanda Bardwell said online shopping would return in a matter of weeks and well before Easter, without an exact date, and that she expected services to start coming back in the early new year; Everyday Rewards dollars usable in store again; stock availability affected, mainly SE Queensland, Adelaide and metropolitan Melbourne; sales to 13 Dec down about $180 million",
+   "operational_as_of": "2026-12-17",
    "logo": "logos/2026-12-woolworths-group.png",
    "logo_source": "https://www.woolworthsgroup.com.au/etc.clientlibs/wwg/clientlibs/clientlib-site/resources/images/icons/apple-touch-icon.png",
    "sources": [
@@ -1834,10 +1902,15 @@
      "title": "Woolworths says 14 million Australian customers' data exposed in cyber breach | Reuters",
      "url": "https://www.reuters.com/5f374b32b07b/world/asia-pacific/woolworths-says-cyber-incident-exposed-database-14-million-member-records-2026-12-04/",
      "date": "2026-12-04"
+    },
+    {
+     "title": "'Well before Easter': Woolworths CEO drops major timeline update on online shopping outage - Nine.com.au",
+     "url": "https://www.nine.com.au/australia-news/woolworths-ceo-online-outage-return-timeline-easter-20261218-p61n4z.html",
+     "date": "2026-12-17"
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-15"
+   "last_updated": "2026-12-18"
   },
   {
    "id": "2026-12-albury-wodonga-health",
@@ -1891,13 +1964,18 @@
    "attack_vector": "Credential compromise",
    "threat_actor": "2027 Dataleaks (claimed)",
    "status": "confirmed",
-   "summary": "Cabrini Health detected unauthorised access to one administrative staff account on 3 December. Some limited administrative patient information was involved, but core patient records and clinical systems were not accessed. The ACSC and OAIC were notified and affected people are being contacted.",
+   "summary": "Cabrini Health detected unauthorised access to one administrative staff account on 3 December. Some limited administrative patient information was involved, but core patient records and clinical systems were not accessed. The ACSC and OAIC were notified and affected people are being contacted. In an update dated 17 December, Cabrini said it was aware that data associated with the incident had been published online and that it was reviewing that information, and that no core health records were compromised and its systems remained fully operational.",
    "operational_status": "no_operational_impact",
    "operational_note": "Clinical systems not accessed",
    "operational_as_of": "2026-12-11",
    "logo": "logos/2026-12-cabrini-health.png",
    "logo_source": "https://www.cabrini.com.au/wp-content/uploads/cropped-Browser-Logo-180x180.png",
    "sources": [
+    {
+     "title": "Cyber incident update - 17 December 2026 - Cabrini",
+     "url": "https://www.cabrini.com.au/cyber-incident-update-17-december-2026/",
+     "date": "2026-12-17"
+    },
     {
      "title": "Cyber incident update - 11 December - Cabrini",
      "url": "https://www.cabrini.com.au/cyber-incident-update-11-december/",
@@ -1910,7 +1988,7 @@
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-12"
+   "last_updated": "2026-12-18"
   },
   {
    "id": "2026-12-crown-resorts",
