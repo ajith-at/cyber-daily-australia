@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "entries": [
   {
    "id": "2026-12-golf-australia-connect",
@@ -1033,18 +1033,23 @@
    "jurisdiction": "QLD",
    "people_affected": null,
    "people_affected_claimed": null,
-   "affected_note": "not disclosed",
+   "affected_note": "not disclosed; Energy Queensland said its completed investigation found no confirmed access to personal or customer information",
    "data_types": [],
    "attack_vector": "Unknown",
    "threat_actor": null,
    "status": "investigating",
-   "summary": "A platform Queenslanders use to check home energy meters, operated by Energy Queensland subsidiary Yurika, was taken offline after unauthorised access by a third party. The state minister said he was aware of the incident; what data was accessed and who was affected has not been released.",
+   "summary": "A platform Queenslanders use to check home energy meters, operated by Energy Queensland subsidiary Yurika, was taken offline after unauthorised access by a third party. The state minister said he was aware of the incident. A revised notice from Energy Queensland, last changed on 18 December 2026, said it had completed its investigation and that there had been no confirmed access to personal or customer information. Energy Queensland said the platform would stay offline while additional security measures were implemented, and has not said how access was gained or who was affected.",
    "operational_status": "disrupted",
-   "operational_note": "Platform taken offline after unauthorised access (12 Dec)",
-   "operational_as_of": "2026-12-12",
+   "operational_note": "InfoDynamics platform remains offline while Energy Queensland implements additional security measures; no restoration timeframe given",
+   "operational_as_of": "2026-12-18",
    "logo": null,
    "logo_source": null,
    "sources": [
+    {
+     "title": "InfoDynamics notice: Energy Queensland completes investigation of cyber security incident",
+     "url": "https://infodynamics.com.au/",
+     "date": "2026-12-18"
+    },
     {
      "title": "Victims, witnesses confidential information accessed in justice department cyber incident - ABC News",
      "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
@@ -1057,7 +1062,7 @@
     }
    ],
    "confidence": "Medium",
-   "last_updated": "2026-12-12"
+   "last_updated": "2026-12-20"
   },
   {
    "id": "2026-12-afg-broker-websites",
@@ -1876,8 +1881,8 @@
    "status": "investigating",
    "summary": "Megaport told the ASX that an intruder accessed 20 physical servers in its Latitude.sh compute business, compromising five, and appears to have reached a back-office database holding limited customer information. Affected customers and the ACSC were notified. Megaport says its core network was not affected.",
    "operational_status": "disrupted",
-   "operational_note": "Latitude.sh virtual machines offline per notes of 9 Dec; later status not checked",
-   "operational_as_of": "2026-12-09",
+   "operational_note": "Latitude.sh status page, last updated 18 December, still listed virtual machines, deploy automation and remote access in major outage; active customer bare metal servers operational, and existing virtual machine disk images will not return in their current form",
+   "operational_as_of": "2026-12-18",
    "logo": null,
    "logo_source": null,
    "sources": [
@@ -1895,10 +1900,15 @@
      "title": "Megaport’s Latitude.sh suffers security breach – ARN",
      "url": "https://www.arnnet.com.au/article/4258197/megaports-latitude-sh-suffers-security-breach.html",
      "date": "2026-12-09"
+    },
+    {
+     "title": "Status - Latitude.sh",
+     "url": "https://status.latitude.sh/",
+     "date": "2026-12-18"
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-12"
+   "last_updated": "2026-12-20"
   },
   {
    "id": "2026-12-st-vincents-hospital-melbourne",
@@ -2959,9 +2969,9 @@
    "threat_actor": null,
    "status": "confirmed",
    "summary": "Bookeasy detected unauthorised activity in early November. Customer names, contact details and booking information may have been accessed; no evidence card details were involved. Parks and accommodation customers in Queensland, Victoria, South Australia and elsewhere received phishing messages, and Parks Victoria paused new campsite bookings.",
-   "operational_status": "partially_restored",
-   "operational_note": "Bookeasy says containment validated; Parks Victoria paused new bookings (11 Nov)",
-   "operational_as_of": "2026-11-13",
+   "operational_status": "restored",
+   "operational_note": "Parks Victoria reopened camping, accommodation and tour bookings on 30 November after an independent forensic investigation; Queensland's national parks booking system also reopened, and South Australia had continued taking bookings",
+   "operational_as_of": "2026-12-02",
    "logo": "logos/2026-11-bookeasy.png",
    "logo_source": "https://www.bookeasy.com/images/2026/02/cropped-CIRCLE_Primary-favicon_Be_BI_Pindrop-180x180.png",
    "sources": [
@@ -2979,10 +2989,15 @@
      "title": "Suspicious WhatsApp messages linked to booking system issue",
      "url": "https://www.parks.vic.gov.au/news/2026/11/11/00/56/suspicious-whatsapp-messages-linked-to-booking-system-issue",
      "date": "2026-11-11"
+    },
+    {
+     "title": "Queensland and Victorian national park online booking systems finally back online - The Grey Nomads",
+     "url": "https://www.thegreynomads.com.au/online-15/",
+     "date": "2026-12-02"
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-12"
+   "last_updated": "2026-12-20"
   },
   {
    "id": "2026-11-calvary-christian-college",
