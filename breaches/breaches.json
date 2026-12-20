@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "entries": [
+  {
+   "id": "2026-12-rolex-australia",
+   "disclosed": "2026-12-21",
+   "incident_date": null,
+   "organisation": "Rolex Australia",
+   "sector": "Retail",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed",
+   "data_types": [
+    "names",
+    "phone numbers",
+    "postal addresses",
+    "email addresses",
+    "social media profiles"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "DMARGE reported that Rolex Australia emailed customers just after midnight on Monday 21 December 2026 to say their personal details may have been stolen. According to the email, as described by DMARGE, Rolex SA in Switzerland, which operates some of the Australian arm's IT, told Rolex Australia in early December that an unknown third party had gained access and exported data. The information involved names, phone numbers, postal addresses, email addresses and social media profiles, although only some of that may apply to any one person, and passwords and banking details were not accessed. Rolex said it had isolated systems, changed credentials, brought in outside specialists and notified the relevant data protection authorities, and that it had so far seen no sign of the data being misused. Rolex subsidiaries in the UK and Singapore also notified customers from 19 and 20 December.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-21",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Rolex Australia Hit By Data Breach, Here's What Actually Happened - DMARGE",
+     "url": "https://dmarge.com/watches/rolex-australia-data-breach",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Rolex hacked - WatchPro",
+     "url": "https://www.watchpro.com/rolex-hacked/",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Rolex cyber attack exposes some customers' personal data - Lianhe Zaobao",
+     "url": "https://www.zaobao.com.sg/en/news/singapore/rolex-cyber-attack-exposes-some-customers-personal-data",
+     "date": "2026-12-20"
+    }
+   ],
+   "confidence": "Medium",
+   "last_updated": "2026-12-21"
+  },
+  {
+   "id": "2026-12-department-of-home-affairs",
+   "disclosed": "2026-12-20",
+   "incident_date": null,
+   "organisation": "Department of Home Affairs",
+   "sector": "Government",
+   "jurisdiction": "Federal",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; the department has not said whether any personal information was accessed",
+   "data_types": [],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "investigating",
+   "summary": "On Sunday 20 December 2026 the Department of Home Affairs said in a notice on its website that it was responding to a cyber incident affecting a limited number of non-core online services, and that as a precaution it had taken some online forms and portals offline while investigations continue. The notice was later updated to say the incident involved a public-facing system that supports a discrete business function and is not part of the department's core operational systems, and that the department had identified and contained the incident through its own monitoring. The department said alternative arrangements had been put in place where possible so people could continue accessing affected services. It has not named the affected services or said whether any personal information was accessed.",
+   "operational_status": "disrupted",
+   "operational_note": "Some online forms and portals taken offline as a precaution; alternative arrangements in place where possible for affected services",
+   "operational_as_of": "2026-12-20",
+   "logo": "logos/2026-12-department-of-home-affairs.png",
+   "logo_source": "https://www.homeaffairs.gov.au/AssetLibrary/dist/assets/images/logo-dark.png",
+   "sources": [
+    {
+     "title": "Australia's Department of Home Affairs hit by cyber attack affecting online services - ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Home Affairs takes some online services offline after 'cyber incident' - SBS News",
+     "url": "https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more - The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Home Affairs \"non-core online services\" hit by cyber attack - iTnews",
+     "url": "https://www.itnews.com.au/news/home-affairs-non-core-online-services-hit-by-cyber-attack-631218",
+     "date": "2026-12-21"
+    }
+   ],
+   "confidence": "Medium",
+   "last_updated": "2026-12-21"
+  },
   {
    "id": "2026-12-golf-australia-connect",
    "disclosed": "2026-12-19",
@@ -17,8 +108,8 @@
    "status": "investigating",
    "summary": "Golf Australia said that on the evening of Friday 18 December 2026 it became aware of unauthorised activity coming from one of the licensed third-party software providers that connect to GA CONNECT, its national handicapping, member management and competition management platform. As a precaution, and to protect golfer and club information, it switched off all third-party software connections to GA CONNECT from 10pm AEDT. In an update at 1pm AEDT on Saturday 19 December, it said no further unauthorised activity had been detected and elevated monitoring remained in place, and that its investigation was continuing with the software provider involved and its technology partner DotGolf. It said connections would not be restored until it was satisfied, through independent technical expertise, that it was safe to do so, and clubs were advised to change their GA CONNECT passwords. Golf Australia has not said whether any golfer or club information was accessed, and the provider involved has not been named.",
    "operational_status": "disrupted",
-   "operational_note": "Third-party club software connections to GA CONNECT switched off, so competition and conforming social scores entered through that software cannot be submitted for handicapping; clubs using GA CONNECT directly and the Golf Australia App were unaffected",
-   "operational_as_of": "2026-12-19",
+   "operational_note": "Third-party club software connections to GA CONNECT switched off, so competition and conforming social scores entered through that software cannot be submitted for handicapping; clubs using GA CONNECT directly and the Golf Australia App were unaffected; on 20 December Golf Australia said the connections would not be restored for handicap submissions on Monday 21 December",
+   "operational_as_of": "2026-12-20",
    "logo": null,
    "logo_source": null,
    "sources": [
@@ -44,7 +135,7 @@
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-19"
+   "last_updated": "2026-12-21"
   },
   {
    "id": "2026-12-aldi-australia",
@@ -1881,8 +1972,8 @@
    "status": "investigating",
    "summary": "Megaport told the ASX that an intruder accessed 20 physical servers in its Latitude.sh compute business, compromising five, and appears to have reached a back-office database holding limited customer information. Affected customers and the ACSC were notified. Megaport says its core network was not affected.",
    "operational_status": "disrupted",
-   "operational_note": "Latitude.sh status page, last updated 18 December, still listed virtual machines, deploy automation and remote access in major outage; active customer bare metal servers operational, and existing virtual machine disk images will not return in their current form",
-   "operational_as_of": "2026-12-18",
+   "operational_note": "Latitude.sh status page, last updated 20 December (21 December AEDT), still listed virtual machines, deploy automation, private networks and remote access in major outage and the API and dashboard in partial outage; active customer bare metal servers operational, existing virtual machine disk images will not return in their current form, and the dashboard and API were scheduled to move to new infrastructure on 21 December with about 3 to 4 hours of downtime",
+   "operational_as_of": "2026-12-21",
    "logo": null,
    "logo_source": null,
    "sources": [
@@ -1904,11 +1995,11 @@
     {
      "title": "Status - Latitude.sh",
      "url": "https://status.latitude.sh/",
-     "date": "2026-12-18"
+     "date": "2026-12-20"
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-20"
+   "last_updated": "2026-12-21"
   },
   {
    "id": "2026-12-st-vincents-hospital-melbourne",
