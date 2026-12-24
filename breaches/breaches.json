@@ -1,6 +1,205 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "entries": [
+  {
+   "id": "2026-12-entertainment-rewards",
+   "disclosed": "2026-12-24",
+   "incident_date": null,
+   "organisation": "Entertainment (Entertainment Rewards, The Entertainment Group)",
+   "sector": "Other",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; Entertainment is notifying impacted members directly by email",
+   "data_types": [
+    "membership details",
+    "names",
+    "email addresses",
+    "phone numbers",
+    "postal addresses",
+    "dates of birth",
+    "order history",
+    "redemption details"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Entertainment, the membership rewards business of The Entertainment Group, said in an update dated 24 December 2026 that the recent outage of its platform was caused by unauthorised activity affecting its systems, and that its investigation was near completion. It said the information impacted includes membership details, contact information, date of birth where provided, and order history, and that there is no evidence payment card details or account passwords were impacted. It is notifying impacted members directly by email and said it is in the process of notifying the relevant agencies. The Guardian reported on 24 December 2026 that Entertainment.com.au had reported a cyber attack exposing members' names, email addresses, phone numbers, postal addresses, order histories and dates of birth. Entertainment said the app is now back online.",
+   "operational_status": "restored",
+   "operational_note": "Entertainment said the recent outage of its platform was caused by the unauthorised activity and that the Entertainment app is now back online and safe to use",
+   "operational_as_of": "2026-12-24",
+   "logo": "logos/2026-12-entertainment-rewards.png",
+   "logo_source": "https://www.entertainment.com.au/crown.gif",
+   "sources": [
+    {
+     "title": "Cyber Incident - What You Need to Know - Entertainment",
+     "url": "https://www.entertainment.com.au/cyber-incident",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Cyber breach of Australian employment services provider includes jobseekers' medical data - The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+     "date": "2026-12-24"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-24"
+  },
+  {
+   "id": "2026-12-praemium-powerwrap",
+   "disclosed": "2026-12-24",
+   "incident_date": null,
+   "organisation": "Praemium (Powerwrap investment platform)",
+   "sector": "Finance & Insurance",
+   "jurisdiction": "VIC",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed",
+   "data_types": [
+    "names",
+    "contact details",
+    "dates of birth",
+    "account information"
+   ],
+   "attack_vector": "Credential compromise",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "In an ASX release on 24 December 2026, Praemium Limited said it had addressed a security incident involving a secondary data environment hosted on Amazon Web Services for its Powerwrap investment platform. It said the unauthorised access had been addressed, with the compromised access credentials revoked and the environment secured against further access using those credentials. The information involved may include names, contact details, dates of birth and account information. Praemium said the affected environment is separate from its primary investment platform and does not provide direct access to client funds, and that it had found no evidence that client funds had been accessed. It has reported the incident to the OAIC and said its investigation into the nature and extent of the incident is continuing.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-24",
+   "logo": "logos/2026-12-praemium-powerwrap.png",
+   "logo_source": "https://www.praemium.com/favicon/apple-touch-icon.png?v=2",
+   "sources": [
+    {
+     "title": "Important update regarding security incident for Powerwrap - Praemium Limited ASX release",
+     "url": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03178646-3A709796",
+     "date": "2026-12-24"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-24"
+  },
+  {
+   "id": "2026-12-matchworks",
+   "disclosed": "2026-12-23",
+   "incident_date": null,
+   "organisation": "MatchWorks",
+   "sector": "Not-for-profit",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; a dark web post seen by Guardian Australia claimed 7,085 files were obtained",
+   "data_types": [
+    "names",
+    "email addresses",
+    "dates of birth",
+    "government ID",
+    "medical information",
+    "allowance information"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "MatchWorks, an employment services provider delivering Workforce Australia and Inclusive Employment services, posted a notice on its website on 23 December 2026 saying it had been the target of a data breach in which hackers accessed and downloaded a number of files containing personal information about clients. In an update dated 24 December, it said it had written directly to affected clients and that clients who did not receive an email were not involved. The Guardian reported that a message sent to one client listed name, email address, date of birth, government ID, medical information and allowance information, and that a dark web post claimed 7,085 files had been obtained, including disability, homelessness, refugee status and criminal history information. MatchWorks said it had notified relevant government bodies and was working with Services Australia to apply extra protections around impacted participant information.",
+   "operational_status": "unknown",
+   "operational_note": "MatchWorks said it had introduced a range of precautionary measures; no service disruption reported",
+   "operational_as_of": "2026-12-24",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Data Breach - December 2026 - MatchWorks",
+     "url": "https://www.matchworks.com.au/news/data-breach-december-2026/",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Cyber breach of Australian employment services provider includes jobseekers' medical data - The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+     "date": "2026-12-24"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-24"
+  },
+  {
+   "id": "2026-12-melbourne-dental-clinic",
+   "disclosed": "2026-12-23",
+   "incident_date": null,
+   "organisation": "Melbourne Dental Clinic (Melbourne Teaching Health Clinics, University of Melbourne)",
+   "sector": "Health",
+   "jurisdiction": "VIC",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; current and former patients were emailed",
+   "data_types": [
+    "patient data"
+   ],
+   "attack_vector": "Insider",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Melbourne Dental Clinic, an independently governed subsidiary of the University of Melbourne that runs a teaching dental clinic in Carlton, emailed current and former patients on the evening of 23 December 2026 about a data breach, ABC News reported on 24 December. The clinic said the breach involved the unauthorised copying and removal of information from its systems by two former employees, that it was not a cyber attack, and that the breach occurred in November. It said the information has now been contained and that a detailed review is under way to confirm exactly what information was involved and who may be affected. The clinic reported the breach to the OAIC, and the University of Melbourne said its own information and systems were not compromised.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-24",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Patient data stolen from Melbourne Dental Clinic by former staff - ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-24/melbourne-dental-clinic-data-breach-victoria-university-teaching/107534284",
+     "date": "2026-12-24"
+    }
+   ],
+   "confidence": "Medium",
+   "last_updated": "2026-12-24"
+  },
+  {
+   "id": "2026-12-petbarn",
+   "disclosed": "2026-12-23",
+   "incident_date": "2026-12-19",
+   "organisation": "Petbarn (Greencross Pet Wellness Company)",
+   "sector": "Retail",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed",
+   "data_types": [
+    "names",
+    "email addresses",
+    "mobile numbers",
+    "billing or shipping addresses",
+    "order details",
+    "dates of birth",
+    "gender",
+    "IP addresses",
+    "partial payment card details",
+    "PayPal account email or payer ID"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Petbarn, the pet supplies retailer owned by Greencross Pet Wellness Company, emailed affected customers on 23 December 2026 to say it had detected unauthorised access to a customer database, with the activity occurring between 18 and 19 December, as reported by 7NEWS. The information potentially accessed included names and contact details, email addresses, mobile numbers, billing or shipping addresses, order details, dates of birth, gender where provided and IP addresses, as well as incomplete payment card details (last four digits, card type and expiry) or, for PayPal customers, the account email address or payer ID. Petbarn said full card numbers, card security codes and PayPal passwords were not stored in the affected database. It said it had blocked the access point and secured the database, and that its forensic investigation is ongoing.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "Petbarn said there had been no wider impact on its systems and its online and in-store services continued to operate normally",
+   "operational_as_of": "2026-12-23",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Australian Petbarn customers sent warning after data breach involving PayPal and IP addresses - 7NEWS",
+     "url": "https://7news.com.au/news/cyber-attack/australian-petbarn-customers-sent-warning-after-data-breach-involving-paypal-and-ip-addresses-c-23335441",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Petbarn warns shoppers of data breach as Queensland Health reports separate incident - emailexpert",
+     "url": "https://emailexpert.com/petbarn-queensland-health-data-breaches-asic/",
+     "date": "2026-12-23"
+    }
+   ],
+   "confidence": "Medium",
+   "last_updated": "2026-12-24"
+  },
   {
    "id": "2026-12-nib-document-storage",
    "disclosed": "2026-12-22",
@@ -547,13 +746,18 @@
    "attack_vector": "Unknown",
    "threat_actor": null,
    "status": "investigating",
-   "summary": "Isentia, an Australian media intelligence firm, told clients by email on 17 December 2026 that it had identified unauthorised access to its systems and had taken the Isentia platform offline while it investigates, as reported by Mumbrella. On 18 December Mumbrella reported that Isentia had told clients usernames and email addresses were likely compromised, that financial information was not believed to have been affected, and that it had no evidence unique monitoring requirements had been accessed. The platform remained offline for a second day, with no restoration timeline given. On 21 December Pulsar Group, Isentia's parent, said in a London Stock Exchange announcement that Isentia had contained the incident and expected to restore access to its MediaPortal platform within 36 hours, subject to final security checks, and that no further unauthorised access had been detected.",
-   "operational_status": "disrupted",
-   "operational_note": "MediaPortal taken offline as a precaution; on 21 December Pulsar said Isentia expected to restore access within 36 hours, subject to final security checks",
-   "operational_as_of": "2026-12-21",
+   "summary": "Isentia, an Australian media intelligence firm, told clients by email on 17 December 2026 that it had identified unauthorised access to its systems and had taken the Isentia platform offline while it investigates, as reported by Mumbrella. On 18 December Mumbrella reported that Isentia had told clients usernames and email addresses were likely compromised, that financial information was not believed to have been affected, and that it had no evidence unique monitoring requirements had been accessed. The platform remained offline for a second day, with no restoration timeline given. On 21 December Pulsar Group, Isentia's parent, said in a London Stock Exchange announcement that Isentia had contained the incident and expected to restore access to its MediaPortal platform within 36 hours, subject to final security checks, and that no further unauthorised access had been detected. On 24 December Mumbrella reported that Isentia had brought its services back online late on 23 December, and that Isentia had told customers it continues to work on the basis that a small portion of the user names and email addresses of platform users may have been accessed.",
+   "operational_status": "restored",
+   "operational_note": "Mumbrella reported on 24 December that Isentia brought its services back online late on Wednesday 23 December, six days after taking them down, after its technology team and cyber security advisers checked and secured each system; Isentia told customers it continues to work on the basis that a small portion of platform user names and email addresses may have been accessed",
+   "operational_as_of": "2026-12-24",
    "logo": null,
    "logo_source": null,
    "sources": [
+    {
+     "title": "Isentia back online a week after cyber attack - Mumbrella",
+     "url": "https://mumbrella.com.au/isentia-back-online-a-week-after-cyber-attack-949096",
+     "date": "2026-12-24"
+    },
     {
      "title": "Isentia shuts down platform after cyber breach - Mumbrella",
      "url": "https://mumbrella.com.au/isentia-shuts-down-platform-after-cyber-breach-948719",
@@ -571,7 +775,7 @@
     }
    ],
    "confidence": "Medium",
-   "last_updated": "2026-12-23"
+   "last_updated": "2026-12-24"
   },
   {
    "id": "2026-12-klevo-fly-wallet",
@@ -1162,12 +1366,17 @@
    "threat_actor": null,
    "status": "confirmed",
    "summary": "QRIDA's online grants application portal was accessed without authorisation, affecting the personal information of 12 individuals. The portal was taken offline within about an hour and affected people were contacted. Officials said there was no evidence of a wider compromise of QRIDA systems.",
-   "operational_status": "disrupted",
-   "operational_note": "Grants portal offline after the incident (12 Dec)",
-   "operational_as_of": "2026-12-12",
+   "operational_status": "restored",
+   "operational_note": "QRIDA website notice, checked 24 December: access to the ApplyOnline portal has been restored and is operating normally, after investigation and independent testing found no evidence of further access",
+   "operational_as_of": "2026-12-24",
    "logo": "logos/2026-12-qrida.png",
    "logo_source": "https://www.qrida.qld.gov.au/themes/custom/govcms_bartik/apple-touch-icon.png",
    "sources": [
+    {
+     "title": "QRIDA home page notice: ApplyOnline portal restored",
+     "url": "https://www.qrida.qld.gov.au/",
+     "date": null
+    },
     {
      "title": "More victims exposed in Queensland cyberattack as fresh breach emerges",
      "url": "https://www.watoday.com.au/national/queensland/more-victims-exposed-in-queensland-cyberattack-as-fresh-breach-emerges-20261212-p61ly7.html",
@@ -1185,7 +1394,7 @@
     }
    ],
    "confidence": "Medium",
-   "last_updated": "2026-12-12"
+   "last_updated": "2026-12-24"
   },
   {
    "id": "2026-12-tasmanian-government",
