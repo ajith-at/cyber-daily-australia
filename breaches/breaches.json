@@ -155,6 +155,41 @@
    "last_updated": "2026-12-24"
   },
   {
+   "id": "2026-12-nous-group",
+   "disclosed": "2026-12-23",
+   "incident_date": null,
+   "organisation": "Nous Group",
+   "sector": "Legal & Professional Services",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed",
+   "data_types": [],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "investigating",
+   "summary": "Nous Group, an Australian management consultancy, said in an operational update published on 23 December 2026 that it had become aware of unauthorised access to its IT environment involving Dicker Data, a third-party provider in its technology supply chain. It said it was investigating the nature and extent of the access and any potential implications for its systems and information, that its assessment was that the situation had been contained, and that it was communicating directly with any impacted staff, clients and suppliers. The Queensland Government said on its cyber response page that Nous Group had advised Queensland Health of a data breach, that investigations were ongoing, and that there was no evidence Queensland Government systems were impacted.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-23",
+   "logo": "logos/2026-12-nous-group.svg",
+   "logo_source": "https://nousgroup.com/assets/img/logos/nousgroup-logo.svg",
+   "sources": [
+    {
+     "title": "Operational update: Cyber security - Nous Group",
+     "url": "https://nousgroup.com/news-media/operational-update-cyber-security",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "Cyber response - Queensland Government (Department of Customer Services, Open Data and Small and Family Business)",
+     "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+     "date": "2026-12-24"
+    }
+   ],
+   "confidence": "Medium",
+   "last_updated": "2026-12-24"
+  },
+  {
    "id": "2026-12-petbarn",
    "disclosed": "2026-12-23",
    "incident_date": "2026-12-19",
@@ -198,6 +233,153 @@
     }
    ],
    "confidence": "Medium",
+   "last_updated": "2026-12-24"
+  },
+  {
+   "id": "2026-12-queensland-health-everlight-radiology",
+   "disclosed": "2026-12-23",
+   "incident_date": null,
+   "organisation": "Queensland Health (Everlight Radiology, third-party provider)",
+   "sector": "Health",
+   "jurisdiction": "QLD",
+   "people_affected": 15,
+   "people_affected_claimed": null,
+   "affected_note": "15 patients of the Sunshine Coast and Gold Coast Hospital and Health Services; affected patients are being contacted directly",
+   "data_types": [
+    "names",
+    "addresses",
+    "dates of birth",
+    "Medicare details"
+   ],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "The Queensland Government said Everlight Radiology, a third-party provider to a number of Hospital and Health Services, notified the Sunshine Coast and Gold Coast Hospital and Health Services on 23 December 2026 that patient details it held had been identified in a data breach. The details included patient names, addresses, dates of birth and Medicare details, with 15 patients impacted. Investigations are ongoing and affected patients are being contacted directly.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-24",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Cyber response - Queensland Government (Department of Customer Services, Open Data and Small and Family Business)",
+     "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Queensland Health data breaches: Five additional cyberattacks confirmed following initial security incident - Brisbane Times",
+     "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html",
+     "date": "2026-12-23"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-24"
+  },
+  {
+   "id": "2026-12-queensland-health-iag",
+   "disclosed": "2026-12-23",
+   "incident_date": "2026-12-12",
+   "organisation": "Queensland Health (IAG, third-party infrastructure advisory service)",
+   "sector": "Government",
+   "jurisdiction": "QLD",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "fewer than 20 staff affected; all have been notified",
+   "data_types": [
+    "work email addresses",
+    "phone numbers"
+   ],
+   "attack_vector": "Social engineering",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "The Queensland Government said IAG, a third-party infrastructure advisory service, identified on 12 December 2026 that an unauthorised person had accessed its Microsoft SharePoint following a cyber attack involving someone impersonating its IT help desk. Some of the files accessed contained Queensland Health staff contact details, including work email addresses and phone numbers. Fewer than 20 staff are affected and all have been notified.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-23",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Cyber response - Queensland Government (Department of Customer Services, Open Data and Small and Family Business)",
+     "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Queensland Health data breaches: Five additional cyberattacks confirmed following initial security incident - Brisbane Times",
+     "url": "https://www.brisbanetimes.com.au/national/queensland/tens-of-thousands-of-staff-a-dozen-patients-caught-in-new-data-leaks-20261223-p61okm.html",
+     "date": "2026-12-23"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-24"
+  },
+  {
+   "id": "2026-12-queensland-health-learning-on-line",
+   "disclosed": "2026-12-23",
+   "incident_date": "2026-12-21",
+   "organisation": "Queensland Health (Learning On-Line staff learning platform)",
+   "sector": "Government",
+   "jurisdiction": "QLD",
+   "people_affected": 29267,
+   "people_affected_claimed": null,
+   "affected_note": "29,267 Hospital and Health Service staff records affected",
+   "data_types": [
+    "names",
+    "payroll numbers",
+    "work email addresses"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "In a consolidated update published on 23 December 2026, the Queensland Government said preliminary investigations indicate a breach of Learning On-Line, a staff learning platform, involving staff account information including names, payroll numbers and work email addresses, with 29,267 Hospital and Health Service staff records affected. The breach was detected and reported to Queensland Health on 21 December 2026. The government said the platform does not hold patient records and is separate from the Queensland Health patient system.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-23",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Cyber response - Queensland Government (Department of Customer Services, Open Data and Small and Family Business)",
+     "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Queensland Health reveals three more cyberattacks amid fears for sensitive patient data - 7NEWS",
+     "url": "https://7news.com.au/news/cyber-attack/queensland-health-reveals-three-more-cyberattacks-amid-fears-for-sensitive-patient-data-c-23336891",
+     "date": "2026-12-23"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-24"
+  },
+  {
+   "id": "2026-12-university-of-queensland",
+   "disclosed": "2026-12-23",
+   "incident_date": null,
+   "organisation": "University of Queensland",
+   "sector": "Education",
+   "jurisdiction": "QLD",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "14,861 records extracted; the university is still analysing what information they contain and which staff or students may be involved",
+   "data_types": [],
+   "attack_vector": "Social engineering",
+   "threat_actor": null,
+   "status": "investigating",
+   "summary": "The University of Queensland said on its incident response page that it is responding to a cyber security incident caused by a social engineering attack, in which attackers impersonated University IT staff during a Microsoft Teams call and gained unauthorised access to a staff account. It said the attackers extracted 14,861 records, that the incident was limited to a single staff account, which has been secured, and that there is no evidence other University accounts, systems or operations have been affected. External experts are analysing the extracted records to establish what information they contain and to identify staff or students whose information may be involved, with that work likely to continue into the New Year. Staff and students were emailed about the incident on 23 December 2026.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-24",
+   "logo": "logos/2026-12-university-of-queensland.png",
+   "logo_source": "https://static.uq.net.au/v10/logos/corporate/uq-apple-touch-icon.png",
+   "sources": [
+    {
+     "title": "Cyber security incident response - The University of Queensland",
+     "url": "https://about.uq.edu.au/safety-and-security/incident-response",
+     "date": "2026-12-24"
+    }
+   ],
+   "confidence": "High",
    "last_updated": "2026-12-24"
   },
   {
