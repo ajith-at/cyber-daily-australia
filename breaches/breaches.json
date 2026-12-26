@@ -1,6 +1,335 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "entries": [
+  {
+   "id": "2026-12-electrolux-australia",
+   "disclosed": "2026-12-25",
+   "incident_date": null,
+   "organisation": "Electrolux Australia (Electrolux, Westinghouse, AEG, BeefEater and Unilux online shops)",
+   "sector": "Retail",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; Electrolux has not said whether any customer information, including payment details, was compromised or how many shoppers may be affected",
+   "data_types": [
+    "payment card details"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "investigating",
+   "summary": "ABC News reported on 25 December 2026 that malicious code designed to steal customers' credit card details had been detected on the Australian online shops of Electrolux, Westinghouse, AEG, BeefEater and Unilux, which share one shopping platform. The security firm Dvuln told the ABC it had confirmed a live payment card skimmer on the checkouts of the five shops, using a look-alike payment window, and that the code had been present on the Westinghouse shop since at least 30 November; OzBreach reported that archived copies of the shops' pages showed the hidden script on all five by 9 September. Electrolux Group said it was investigating to determine the extent of any activity and had stopped access to the payment gateways on all sites as a precaution. The five shops were taken offline on the afternoon of 25 December and, according to OzBreach, were back online by 11:31 pm Brisbane time that night without the script on the pages it loaded.",
+   "operational_status": "partially_restored",
+   "operational_note": "Electrolux stopped access to the payment gateways on the affected sites and the five shops went offline on 25 December; OzBreach reported all five were back online late on 25 December without the script on the pages it loaded, but has not seen the payment pages",
+   "operational_as_of": "2026-12-25",
+   "logo": "logos/2026-12-electrolux-australia.png",
+   "logo_source": "https://www.electrolux.com.au/Static/css/themes/electrolux/images/apple-touch-icon.png",
+   "sources": [
+    {
+     "title": "Electrolux customers exposed in latest credit card skimming attack - ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Electrolux takes shops offline after report card skimmer operating for weeks - nine.com.au",
+     "url": "https://www.nine.com.au/australia-news/electrolux-takes-shops-offline-after-report-card-skimmer-operating-for-weeks-20261226-p61osn.html",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Suspected card-skimming code was on five Electrolux online shops by 9 September, OzBreach finds",
+     "url": "https://ozbreach.com/reports/electrolux-card-skimmer",
+     "date": "2026-12-25"
+    }
+   ],
+   "confidence": "Medium",
+   "last_updated": "2026-12-26"
+  },
+  {
+   "id": "2026-12-officeworks-fujifilm",
+   "disclosed": "2026-12-25",
+   "incident_date": null,
+   "organisation": "Officeworks (FUJIFILM Reimagine photo printing provider)",
+   "sector": "Retail",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed",
+   "data_types": [
+    "email addresses",
+    "phone numbers"
+   ],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "In an undated media release, Officeworks said it had been notified by FUJIFILM Reimagine, a third-party provider that supports Officeworks and many other businesses with photo printing services, of unauthorised third-party access to Fujifilm's systems. Officeworks said the information accessed may include some customers' email addresses and phone numbers, and that no customer credit card details or other payment information was affected. It said it was continuing to work with Fujifilm to understand the full extent of the incident and to ensure support is available to affected customers. Photo printing services at Officeworks, Big W and Harvey Norman had been unavailable since 11 December 2026, when SBS News reported that Fujifilm had suspended services as a precaution; Officeworks' statement does not say whether the two are connected. This is separate from the earlier incidents at Officeworks' trade-in provider Moorup Technology and the review platform Bazaarvoice.",
+   "operational_status": "unknown",
+   "operational_note": "Photo printing services at Officeworks were reported unavailable from 11 December; Officeworks has not said whether the outage is connected to the Fujifilm incident",
+   "operational_as_of": "2026-12-25",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Officeworks statement on FUJIFILM Reimagine IT Security Incident (media release)",
+     "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/media_release_fujifilm.pdf",
+     "date": null
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-26"
+  },
+  {
+   "id": "2026-12-canberra-health-services-everlight-radiology",
+   "disclosed": "2026-12-24",
+   "incident_date": "2026-12-07",
+   "organisation": "Canberra Health Services (Everlight Radiology, external medical imaging provider)",
+   "sector": "Health",
+   "jurisdiction": "ACT",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; medical imaging patients at Canberra Hospital and North Canberra Hospital between 2019 and 2025; impacted patients will be contacted directly",
+   "data_types": [
+    "personal information",
+    "health"
+   ],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Canberra Health Services said on 24 December 2026 that it had been notified of a cyber security incident on 7 December 2026 involving Everlight Radiology, an external provider of medical imaging services, in which an unauthorised party accessed a single Everlight staff account. It said Everlight's investigation had been completed and that Everlight provided details of the affected information on 24 December. Canberra Health Services confirmed the incident involved access to some personal and clinical information relating to medical imaging patients at Canberra Hospital and North Canberra Hospital between 2019 and 2025, and said patients identified as impacted will be contacted directly over the coming weeks.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-24",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Everlight Radiology Cyber Security Incident - Canberra Health Services",
+     "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident",
+     "date": "2026-12-24"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-26"
+  },
+  {
+   "id": "2026-12-ipc-health",
+   "disclosed": "2026-12-24",
+   "incident_date": "2026-12-10",
+   "organisation": "IPC Health",
+   "sector": "Health",
+   "jurisdiction": "VIC",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; IPC Health is working to identify the individuals involved",
+   "data_types": [
+    "personal information"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "IPC Health, a community health service in Melbourne's west, said on its website that it is responding to a cyber security incident involving unauthorised access to internal information on 10 December 2026. It said its investigation found that some files containing personal information were downloaded, and that it is working to identify the individuals involved. IPC Health said its electronic records and client information systems have not been compromised and that there has been no disruption to client care or service delivery.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "IPC Health said there has been no disruption to client care or service delivery",
+   "operational_as_of": "2026-12-24",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Cyber security incident - IPC Health",
+     "url": "https://www.ipchealth.com.au/",
+     "date": null
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-26"
+  },
+  {
+   "id": "2026-12-papinelle-triple-whale",
+   "disclosed": "2026-12-24",
+   "incident_date": "2026-10-30",
+   "organisation": "Papinelle (Triple Whale analytics provider)",
+   "sector": "Retail",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; Papinelle said a large proportion of its Australian online store's customer records were potentially accessed",
+   "data_types": [
+    "names",
+    "email addresses",
+    "home and mailing addresses",
+    "phone numbers",
+    "purchase history"
+   ],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "In a statement published on 24 December 2026, Papinelle said that on or about 30 October 2026 an unauthorised party accessed the platform of Triple Whale, a US analytics provider, and copied some customer records of Papinelle's Australian online store. It said the information accessed may have included names, home and mailing addresses, email addresses, phone numbers, customer segment and the total amount purchased, but not banking, password or payment card information. Papinelle said it had ended its agreement with Triple Whale and removed the app from its store, and had reported the incident to the Australian Cyber Security Centre and notified the OAIC. This is separate from the earlier Triple Whale incident disclosed by Scanlan Theodore.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "Papinelle said customers can keep shopping and that Triple Whale is no longer connected to its store",
+   "operational_as_of": "2026-12-24",
+   "logo": "logos/2026-12-papinelle-triple-whale.png",
+   "logo_source": "https://www.papinelle.com/cdn/shop/files/favicon.png?v=1728359823&width=180",
+   "sources": [
+    {
+     "title": "Triple Whale Data Incident - Papinelle FAQ",
+     "url": "https://www.papinelle.com/pages/faq",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "An update on the Triple Whale security incident - Triple Whale",
+     "url": "https://www.triplewhale.com/blog/security-incident-update",
+     "date": "2026-12-03"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-26"
+  },
+  {
+   "id": "2026-12-supre",
+   "disclosed": "2026-12-24",
+   "incident_date": "2026-12-23",
+   "organisation": "Supré (Cotton On Group)",
+   "sector": "Retail",
+   "jurisdiction": "National",
+   "people_affected": 32462,
+   "people_affected_claimed": null,
+   "affected_note": "32,462 Supré customers potentially impacted; all were contacted directly on 24 December 2026",
+   "data_types": [
+    "payment card details",
+    "names",
+    "email addresses",
+    "phone numbers",
+    "postal addresses"
+   ],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Supré, part of the Cotton On Group, said in a statement reported by 7NEWS that on 24 December 2026 it identified unauthorised activity on its website via an external website analytics service that allowed an unauthorised party to capture payment card details and personal information entered by customers during checkout between 10 November and 24 December 2026. It said 32,462 customers were potentially impacted and all were contacted directly on 24 December. ABC News reported that the code, which researchers linked to a third-party monitoring tool called SkyGlue, showed shoppers a look-alike payment window, and that Dvuln found it harvested full card numbers, expiry dates and security codes as well as names, emails, phone numbers and postal addresses. Supré said it disabled the affected analytics service, that specialists had verified the website is operating securely, and that it had notified the OAIC and the Australian Cyber Security Centre.",
+   "operational_status": "restored",
+   "operational_note": "Supré said its internal and independent cyber security specialists verified that the website is operating securely after the affected analytics service was disabled",
+   "operational_as_of": "2026-12-24",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "More than 30,000 Supré customers caught up in card-skimming cyberattack - 7NEWS",
+     "url": "https://7news.com.au/news/cyber-attack/more-than-30000-supr-customers-caught-up-in-card-skimming-cyberattack-c-23339727",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Supré customers' card details stolen by hackers in six-week mass skimming attack - ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Supré apologises after possible breach of tens of thousands of customer payment card details - SBS News",
+     "url": "https://www.sbs.com.au/news/article/supre-apologises-after-possible-breach-of-tens-of-thousands-of-customer-payment-card-details/u1yz7i70v",
+     "date": "2026-12-25"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-26"
+  },
+  {
+   "id": "2026-12-priceline-pulse-rewards",
+   "disclosed": "2026-12-23",
+   "incident_date": "2026-12-17",
+   "organisation": "Priceline Pharmacy (Wesfarmers Health; Pulse Rewards loyalty program)",
+   "sector": "Retail",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "a small number of Pulse Rewards members; affected members have been notified",
+   "data_types": [
+    "names",
+    "email addresses",
+    "gender",
+    "mailing addresses",
+    "mobile phone numbers",
+    "dates of birth",
+    "member numbers",
+    "voucher information"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Wesfarmers Health said on 23 December 2026 that it had identified a cyber security incident involving unauthorised access to its Pulse Rewards loyalty program, used by Priceline Pharmacy. It said the incident occurred on 17 December 2026 and has been contained, and that a number of Pulse Rewards records affecting a small number of members may have been accessed. The data accessed may include names, email addresses, gender, mailing addresses, mobile phone numbers, dates of birth, member numbers and voucher information; Wesfarmers Health said no member passwords, credit card or personal health information had been compromised. It said it had notified affected members, temporarily limited Pulse Rewards to in-store use and taken the Priceline Pharmacy App offline, and had notified the OAIC.",
+   "operational_status": "partially_restored",
+   "operational_note": "Pulse Rewards temporarily limited to in-store use and the Priceline Pharmacy App taken offline; stores open and online ordering available",
+   "operational_as_of": "2026-12-23",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Wesfarmers Health Cyber Security Incident - Wesfarmers Health",
+     "url": "https://www.wesfarmershealth.com.au/wesfarmers-health-cyber-security-incident",
+     "date": "2026-12-23"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-26"
+  },
+  {
+   "id": "2026-12-smith-family-funraisin",
+   "disclosed": "2026-12-23",
+   "incident_date": null,
+   "organisation": "The Smith Family (Funraisin fundraising platform)",
+   "sector": "Not-for-profit",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; The Smith Family said it has contacted the supporters who were impacted",
+   "data_types": [],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "investigating",
+   "summary": "The Smith Family said in a notice to supporters and donors that Funraisin, an online platform it uses for certain donation activities including community fundraising, advised it on 8 December 2026 that Funraisin had experienced a cyber incident which may have resulted in an unauthorised party accessing information entered into some of its donation pages. It said the unauthorised activity took place between 20 and 29 November and between 3 and 5 December 2026, and that Funraisin had not yet confirmed whether any donor or supporter information was extracted. The Smith Family said it had contacted the supporters who were impacted. This is the same Funraisin incident reported by MS Plus.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-23",
+   "logo": "logos/2026-12-smith-family-funraisin.svg",
+   "logo_source": "https://www.thesmithfamily.com.au/-/media/site/global/the-smith-family-logo-desktop-168.svg",
+   "sources": [
+    {
+     "title": "Notice to our supporters and donors - The Smith Family",
+     "url": "https://www.thesmithfamily.com.au/donor-support",
+     "date": null
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-26"
+  },
+  {
+   "id": "2026-12-integratedliving",
+   "disclosed": "2026-12-21",
+   "incident_date": null,
+   "organisation": "integratedliving Australia",
+   "sector": "Health",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; integratedliving is contacting individuals directly by email, letter or phone",
+   "data_types": [
+    "staff information",
+    "client information"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "integratedliving Australia, an aged care and home care provider, said in a statement last updated on 21 December 2026 that it had recently experienced a cyber incident involving unauthorised access to a single internal account. It said its investigation confirmed that some staff and client information was involved, and that there had been no disruption to its services. It said it is contacting individuals directly where its review identified information that may need specific advice or support, and that it had notified the OAIC, the Australian Cyber Security Centre and the Aged Care Quality and Safety Commission.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "integratedliving said there has been no disruption to its services",
+   "operational_as_of": "2026-12-21",
+   "logo": "logos/2026-12-integratedliving.png",
+   "logo_source": "https://integratedliving.org.au/media/1012/logo-lg.png",
+   "sources": [
+    {
+     "title": "Cyber Security Incident Update - integratedliving Australia",
+     "url": "https://integratedliving.org.au/cyber-security-incident-update/",
+     "date": "2026-12-21"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-26"
+  },
   {
    "id": "2026-12-entertainment-rewards",
    "disclosed": "2026-12-24",
@@ -87,21 +416,24 @@
    "organisation": "MatchWorks",
    "sector": "Not-for-profit",
    "jurisdiction": "National",
-   "people_affected": null,
+   "people_affected": 25000,
    "people_affected_claimed": null,
-   "affected_note": "not disclosed; a dark web post seen by Guardian Australia claimed 7,085 files were obtained",
+   "affected_note": "MatchWorks said it had contacted 25,000 clients whose information had been accessed (ABC News, 24 December); a dark web post seen by Guardian Australia claimed 7,085 files were obtained",
    "data_types": [
     "names",
     "email addresses",
     "dates of birth",
     "government ID",
     "medical information",
-    "allowance information"
+    "allowance information",
+    "phone numbers",
+    "Centrelink Customer Reference Numbers",
+    "disability information"
    ],
    "attack_vector": "Unknown",
    "threat_actor": null,
    "status": "confirmed",
-   "summary": "MatchWorks, an employment services provider delivering Workforce Australia and Inclusive Employment services, posted a notice on its website on 23 December 2026 saying it had been the target of a data breach in which hackers accessed and downloaded a number of files containing personal information about clients. In an update dated 24 December, it said it had written directly to affected clients and that clients who did not receive an email were not involved. The Guardian reported that a message sent to one client listed name, email address, date of birth, government ID, medical information and allowance information, and that a dark web post claimed 7,085 files had been obtained, including disability, homelessness, refugee status and criminal history information. MatchWorks said it had notified relevant government bodies and was working with Services Australia to apply extra protections around impacted participant information.",
+   "summary": "MatchWorks, an employment services provider delivering Workforce Australia and Inclusive Employment services, posted a notice on its website on 23 December 2026 saying it had been the target of a data breach in which hackers accessed and downloaded a number of files containing personal information about clients. In an update dated 24 December, it said it had written directly to affected clients and that clients who did not receive an email were not involved. The Guardian reported that a message sent to one client listed name, email address, date of birth, government ID, medical information and allowance information, and that a dark web post claimed 7,085 files had been obtained, including disability, homelessness, refugee status and criminal history information. ABC News reported on 24 December that MatchWorks said it had contacted 25,000 clients whose information had been accessed, that the type of information stolen varied by individual, and that information accessed included, for some clients, Centrelink Customer Reference Numbers, allowance information, disability and medical information. MatchWorks said it had notified relevant government bodies and was working with Services Australia to apply extra protections around impacted participant information.",
    "operational_status": "unknown",
    "operational_note": "MatchWorks said it had introduced a range of precautionary measures; no service disruption reported",
    "operational_as_of": "2026-12-24",
@@ -117,10 +449,15 @@
      "title": "Cyber breach of Australian employment services provider includes jobseekers' medical data - The Guardian",
      "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
      "date": "2026-12-24"
+    },
+    {
+     "title": "Job provider MatchWorks hit by cyber attack affecting 25,000 clients - ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870",
+     "date": "2026-12-24"
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-24"
+   "last_updated": "2026-12-26"
   },
   {
    "id": "2026-12-melbourne-dental-clinic",
