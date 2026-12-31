@@ -136,3 +136,15 @@
   .bz-row td[data-label="People affected"] { flex-wrap: wrap; }
   .bz-row td[data-label="Organisation"] { }
 }
+
+/* Locked 2026 trends */
+.bz-trends { margin-top: 1rem; display: grid; gap: .85rem; min-width: 0; scroll-margin-top: 1rem; }
+.bz-trends > * { min-width: 0; }
+.bz-trends h3 { margin-top: .75rem; font-size: 1.05rem; }
+.bz-trends ul { margin: 0; padding-left: 1.25rem; display: grid; gap: .35rem; }
+.bz-trends-scroll { overflow-x: auto; max-width: 100%; border: 1px solid var(--line); border-radius: var(--r-inset); }
+.bz-trends table { width: 100%; border-collapse: collapse; font-size: .85rem; font-variant-numeric: tabular-nums; }
+.bz-trends th, .bz-trends td { padding: .5rem .7rem; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+.bz-trends thead th { background: var(--soft); color: var(--muted); font-weight: 600; }
+.bz-trends tr:last-child > * { border-bottom: 0; }
+.bz-trends-scroll:focus-visible { outline: 2px solid var(--indigo); outline-offset: 2px; }
