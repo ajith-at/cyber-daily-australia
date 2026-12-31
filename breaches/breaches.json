@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "entries": [
+  {
+   "id": "2026-12-equifax-australia",
+   "disclosed": "2026-12-31",
+   "incident_date": null,
+   "organisation": "Equifax Australia",
+   "sector": "Finance & Insurance",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; Equifax said an unauthorised third party accessed a number of individual credit files, and neither Equifax nor Pepper Money specified how many",
+   "data_types": [
+    "credit files",
+    "identity details",
+    "financial"
+   ],
+   "attack_vector": "Credential compromise",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Equifax Australia said an unauthorised third party used credentials assigned to an Equifax Australia lending customer to access a number of individual credit files over a three-day period. ABC News reported on 31 December 2026 that it was aware of at least 10 people notified by Equifax that someone had tried to take out a $1,000 loan in their name from Pepper Money, and that Equifax said it had disabled the credentials and would notify affected consumers by mail and place blocks on their credit reports. The Sydney Morning Herald reported that the credentials were Pepper Money's. Pepper Money said it did not request the credit checks and that its systems had not been compromised, and Equifax said its investigations had not suggested its own systems were compromised.",
+   "operational_status": "unknown",
+   "operational_note": "Not reported",
+   "operational_as_of": "2026-12-31",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Equifax customers report fraudulent loan attempts after credit files breach - ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Fraudsters gain access to Australians' credit data; Commsec hit in separate attack - The Sydney Morning Herald",
+     "url": "https://www.smh.com.au/business/consumer-affairs/three-day-window-fraudsters-breach-loan-provider-to-access-customers-credit-data-20261231-p61phb.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "confidence": "Medium",
+   "last_updated": "2026-12-31"
+  },
+  {
+   "id": "2026-12-commsec-au10tix",
+   "disclosed": "2026-12-30",
+   "incident_date": null,
+   "organisation": "CommSec (AU10TIX identity verification provider)",
+   "sector": "Finance & Insurance",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; a CommSec spokesman said an unauthorised party accessed a small number of customers' personal information, and Commonwealth Bank declined to say how many people were affected",
+   "data_types": [
+    "ID documents",
+    "driver licences",
+    "passports",
+    "photos"
+   ],
+   "attack_vector": "Third-party/supply chain",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "CommSec, the Commonwealth Bank's online share trading service, began notifying some customers with international trading accounts on 30 December 2026 that copies of identity documents and selfies they had provided for identity checks were accessed and taken in a breach of AU10TIX, a third-party identity verification provider. ABC News reported that the theft took place in November, that CommSec said it was informed of its exposure on 21 December, and that affected customers were urged to contact the Australian Passport Office. A CommSec spokesman said the company's own systems had not been affected. AU10TIX said it identified unauthorised access to identity verification data on 25 November 2026.",
+   "operational_status": "no_operational_impact",
+   "operational_note": "A CommSec spokesman said CommSec's systems have not been affected by this incident",
+   "operational_as_of": "2026-12-31",
+   "logo": "logos/2026-12-commsec-au10tix.png",
+   "logo_source": "https://www.commsec.com.au/apple-touch-icon.png",
+   "sources": [
+    {
+     "title": "CommSec clients have passport and ID details stolen in third-party cyber attack - ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Australian share traders alerted over data breach - AAP",
+     "url": "https://aapnews.aap.com.au/news/australian-share-traders-alerted-over-data-breach",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "CommSec international clients' IDs stolen in third-party vendor hack - Australian Financial Review",
+     "url": "https://www.afr.com/companies/financial-services/commsec-international-clients-ids-stolen-in-third-party-vendor-hack-20261231-p61phq",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Security Incident Update - AU10TIX",
+     "url": "https://www.au10tix.com/blog/security-incident-update/",
+     "date": "2026-12-05"
+    }
+   ],
+   "confidence": "Medium",
+   "last_updated": "2026-12-31"
+  },
+  {
+   "id": "2026-12-synnex-australia",
+   "disclosed": "2026-12-29",
+   "incident_date": "2026-12-27",
+   "organisation": "Synnex Australia",
+   "sector": "Technology",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; Synnex Australia said an unauthorised account gained access to some customer tenants, and has not said whether personal information was taken",
+   "data_types": [],
+   "attack_vector": "Credential compromise",
+   "threat_actor": null,
+   "status": "investigating",
+   "summary": "In a notice dated 29 December 2026, Synnex Australia told its cloud solution provider partners that on 28 December it identified unauthorised access to a sign-in used to administer partners' Microsoft services, and that its investigation indicated the incident occurred on 27 December. It said an unauthorised account gained access to some customer tenants, including access to Azure Key Vault and Azure Resource Manager, and that it had revoked the sessions and users involved and removed its Microsoft delegated partner access to customer tenancies for all partners. Huntress reported on 28 December that a Synnex technician login obtained Azure access tokens in at least 426 Microsoft 365 tenants it protects. Synnex Australia has not said whether personal information was accessed.",
+   "operational_status": "unknown",
+   "operational_note": "Synnex Australia said on 29 December that it was planning for its cloud portal to be online on 31 December 2026",
+   "operational_as_of": "2026-12-29",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "Important security update for all CSP Synnex partners: cyber incident and the actions we have taken - Synnex Australia",
+     "url": "https://www.synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security/",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "2026 - December - Synnex Vulnerability - Huntress Support",
+     "url": "https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability",
+     "date": "2026-12-28"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-31"
+  },
+  {
+   "id": "2026-12-mybudget",
+   "disclosed": "2026-12-29",
+   "incident_date": "2026-12-20",
+   "organisation": "MyBudget",
+   "sector": "Finance & Insurance",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; MyBudget said it has not yet confirmed whether individuals' personal information has been impacted by a reportable data breach",
+   "data_types": [],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "investigating",
+   "summary": "MyBudget, an Australian budgeting and bill-payment service, said security monitoring flagged unusual activity on 20 December 2026 and that it took its legacy client-facing mobile app and web portal offline as a precaution. In an update dated 30 December 2026 it said the unusual activity was cyber security related and limited to those client-facing platforms, and that it had not yet confirmed whether personal information had been impacted by a reportable data breach. It said client funds remain safe in trust accounts and that budgets, scheduled payments and banking runs continue as normal.",
+   "operational_status": "partially_restored",
+   "operational_note": "As of 30 December 2026 the updated mobile app was back online, while the Client Portal, including live messaging, remained unavailable",
+   "operational_as_of": "2026-12-30",
+   "logo": null,
+   "logo_source": null,
+   "sources": [
+    {
+     "title": "The MyBudget App Is Back Online: Status & FAQs - MyBudget",
+     "url": "https://www.mybudget.com.au/outage/",
+     "date": "2026-12-30"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-31"
+  },
   {
    "id": "2026-12-hellofresh-australia",
    "disclosed": "2026-12-24",
@@ -357,6 +511,49 @@
    ],
    "confidence": "High",
    "last_updated": "2026-12-26"
+  },
+  {
+   "id": "2026-12-access-software-fasttrack360",
+   "disclosed": "2026-12-23",
+   "incident_date": "2026-12-17",
+   "organisation": "Access Software Australia (FastTrack360)",
+   "sector": "Technology",
+   "jurisdiction": "National",
+   "people_affected": null,
+   "people_affected_claimed": null,
+   "affected_note": "not disclosed; Access Software Australia said an unauthorised third party downloaded files and data, and that it does not yet know exactly what was taken for each person",
+   "data_types": [
+    "names",
+    "contact details",
+    "dates of birth",
+    "ID documents",
+    "financial",
+    "health",
+    "employment records"
+   ],
+   "attack_vector": "Unknown",
+   "threat_actor": null,
+   "status": "confirmed",
+   "summary": "Access Software Australia said in an update last dated 23 December 2026 that on 17 December it found an unauthorised third party had accessed parts of its systems and downloaded files and data from FastTrack360, a recruitment and payroll platform used by recruitment agencies and labour hire businesses. It said people who applied for work or worked through those businesses may have had documents copied, which could include contact and identity details, identity documents, bank, superannuation and tax details, medical documents, police check results and employment records. It said the incident was limited to servers in Australia, that affected systems were taken offline, secured and restored, and that it had reported the incident to the OAIC and the New Zealand Privacy Commissioner. Programmed said on 30 December 2026 that The Access Group told it on 22 December that Programmed was among the clients affected, and that this did not mean anyone's personal information had been confirmed as compromised.",
+   "operational_status": "restored",
+   "operational_note": "Access Software Australia said it took the affected systems offline and strengthened their security before restoring them; Programmed said FastTrack360 was taken offline, secured and restored",
+   "operational_as_of": "2026-12-30",
+   "logo": "logos/2026-12-access-software-fasttrack360.png",
+   "logo_source": "https://www.theaccessgroup.com/apple-touch-icon.png",
+   "sources": [
+    {
+     "title": "Cyber Incident Update on FastTrack360 - The Access Group",
+     "url": "https://www.theaccessgroup.com/en-au/products/fasttrack360/cyber-incident-update/",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "FastTrack 360 Security Update - Programmed",
+     "url": "https://programmed.com.au/fasttrack-360-security-update/",
+     "date": "2026-12-30"
+    }
+   ],
+   "confidence": "High",
+   "last_updated": "2026-12-31"
   },
   {
    "id": "2026-12-integratedliving",
@@ -2059,7 +2256,7 @@
    "id": "2026-12-yotpo-australian-retailers",
    "disclosed": "2026-12-12",
    "incident_date": null,
-   "organisation": "Yotpo (Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby, Antler, David Jones, Decjuba, LSKD, P.E. Nation, Quad Lock, Volcom, MX Store, Huxbaby, Kikki.K, Mode Mischief, Selfie Leslie, Bonds, Pushys, Muscle Nation, Bras n Things, Orange Sherbet, Billini, Meshki, Billabong, Quiksilver, Kmart, Early Settler, Henne, Beacon Lighting, IKEA Australia, GUESS Australia, ALEXANDRA, Maggie Beer, The Hamper Emporium, Gifts Australia, Fantastic Furniture, Endota, Hello Molly, Bulk Nutrients, Macro Mike, Archies Footwear, Boori, Mocka, Showpo, Pablo & Rusty's, Dr. Dough Donuts, Strandbags, Bed Threads, Kidstuff, Oboz, Roxy, Princess Polly, Mr Vitamins, Go-To Skincare, Ecosa, Industrie, Tiger Mist, I.AM.GIA, Tommee Tippee, Minimax, Supplementmart, Beginning Boutique)",
+   "organisation": "Yotpo (Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby, Antler, David Jones, Decjuba, LSKD, P.E. Nation, Quad Lock, Volcom, MX Store, Huxbaby, Kikki.K, Mode Mischief, Selfie Leslie, Bonds, Pushys, Muscle Nation, Bras n Things, Orange Sherbet, Billini, Meshki, Billabong, Quiksilver, Kmart, Early Settler, Henne, Beacon Lighting, IKEA Australia, GUESS Australia, ALEXANDRA, Maggie Beer, The Hamper Emporium, Gifts Australia, Fantastic Furniture, Endota, Hello Molly, Bulk Nutrients, Macro Mike, Archies Footwear, Boori, Mocka, Showpo, Pablo & Rusty's, Dr. Dough Donuts, Strandbags, Bed Threads, Kidstuff, Oboz, Roxy, Princess Polly, Mr Vitamins, Go-To Skincare, Ecosa, Industrie, Tiger Mist, I.AM.GIA, Tommee Tippee, Minimax, Supplementmart, Beginning Boutique, Culture Kings)",
    "sector": "Retail",
    "jurisdiction": "National",
    "people_affected": null,
@@ -2075,7 +2272,7 @@
    "attack_vector": "Third-party/supply chain",
    "threat_actor": null,
    "status": "confirmed",
-   "summary": "Yotpo, a provider of customer reviews and loyalty programs for online stores, confirmed in a public notice that a third party had obtained unauthorised access to its data, including data from some of its merchants' stores. Australian brands including Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby and Antler told customers by email, as reported by press, that names, email addresses and phone numbers, and for some brands postal addresses and order details, had been accessed. By 17 December ABC News and SmartCompany listed further affected Australian brands, including David Jones, Decjuba, LSKD, P.E. Nation, Quad Lock, Volcom, MX Store, Huxbaby, Kikki.K, Mode Mischief and Selfie Leslie. ABC News, in an article updated on 18 December, also listed Bonds, Pushys, Independence Australia, Aje, Mingle and Muscle Nation among affected brands, and quoted an email to affected Bonds customers saying names, email addresses and phone numbers were included and that Bonds' own systems were not affected. SBS News listed Muscle Nation among the Australian brands identified. SmartCompany reported that Pushys told some customers their historic data was exposed, although Pushys said it had stopped using Yotpo before the leak. David Jones's Yotpo exposure is separate from the breach of its own Rewards customer information system disclosed on 11 December. The same ABC list also named Bras n Things, Orange Sherbet, Billini and Meshki. The Sydney Morning Herald reported on 18 December that Billabong and Quiksilver were among brands contacting customers. Kmart emailed customers on 18 December, as reported by 7NEWS and EFTM, saying names, email addresses, order numbers and products purchased held by Yotpo were accessed, and that phone numbers, passwords, payment details and Kmart account information were not. Early Settler said in a notice dated 18 December that the information related to customers who purchased through its Australian website, earlysettler.com.au, and included names, email addresses, order numbers, order dates and products purchased, plus phone numbers for a smaller group of customers, but not payment card or bank details, passwords or identity documents; it said its own systems were not affected and that it had notified the OAIC. Henne posted a notice on its privacy policy page saying Yotpo told it on 10 December that an unauthorised third party had downloaded data from one of its internal systems, confirmed on 13 December that some Henne customers were included, and advised the access was contained on 14 December; the information involved was names, email addresses, phone numbers and details of past orders such as order numbers, dates and products purchased, with no payment card details or passwords. Beacon Lighting said in a support notice dated 18 December that the information accessed through Yotpo, which manages its product reviews, included customer names, email addresses and mobile numbers, that its website and internal account systems were not compromised, and that account passwords, payment card details and postal addresses were not involved; it said it had contacted affected customers and notified the OAIC. The brands said payment details and passwords were not involved. Yotpo has not named the affected merchants or said how many people were affected, and said on 14 December that the unauthorised access was contained. IKEA Australia said in a newsroom notice dated 21 December that Yotpo had confirmed certain IKEA customer data was accessed and downloaded, that customers who submitted a product review in 2024 or earlier may have been affected, and that IKEA systems were not affected. GUESS Australia, in a notice last updated 21 December, said a third-party provider used for product review, loyalty and SMS features confirmed on 13 December that personal information of GUESS Australia online store customers had been downloaded, including full name, email address, telephone number and order information, but not payment, banking, password, address or identity document details. ALEXANDRA said in a notice that Yotpo confirmed on 12 December that data including some ALEXANDRA customers' names, email addresses, phone numbers and past order details had been downloaded. Maggie Beer, The Hamper Emporium and Gifts Australia, part of Maggie Beer Holdings, said in a customer notice that Yotpo told them on 13 December that information including names and email addresses, telephone numbers for some individuals and, for some customers, order numbers, order dates and product names had been downloaded, and that they had notified the OAIC. The Nightly, in a list updated on 23 December, named further Australian brands whose customers were caught up in the Yotpo breach, including Fantastic Furniture, which it said emailed customers on 22 December, Endota, Hello Molly, Bulk Nutrients, Macro Mike, Archies Footwear, Boori, Mocka, Showpo, Pablo & Rusty's, Dr. Dough Donuts, Strandbags, Bed Threads, Kidstuff, Oboz, Roxy, Princess Polly, Mr Vitamins and Go-To Skincare, and reported that cybersecurity provider Ironsights had listed Ecosa, Industrie, Tiger Mist, I.AM.GIA, Tommee Tippee, Minimax and Supplementmart among those caught up. Beginning Boutique said in a public notice that Yotpo, its former provider, told it on 13 December 2026 that an unauthorised third party had downloaded customer information, including names, email addresses, some phone numbers and order details; Beginning Boutique said its own systems were not affected and that it had notified the OAIC.",
+   "summary": "Yotpo, a provider of customer reviews and loyalty programs for online stores, confirmed in a public notice that a third party had obtained unauthorised access to its data, including data from some of its merchants' stores. Australian brands including Kathmandu, Rip Curl, Saba, Jag, Sportscraft, Alpha-H, Purebaby and Antler told customers by email, as reported by press, that names, email addresses and phone numbers, and for some brands postal addresses and order details, had been accessed. By 17 December ABC News and SmartCompany listed further affected Australian brands, including David Jones, Decjuba, LSKD, P.E. Nation, Quad Lock, Volcom, MX Store, Huxbaby, Kikki.K, Mode Mischief and Selfie Leslie. ABC News, in an article updated on 18 December, also listed Bonds, Pushys, Independence Australia, Aje, Mingle and Muscle Nation among affected brands, and quoted an email to affected Bonds customers saying names, email addresses and phone numbers were included and that Bonds' own systems were not affected. SBS News listed Muscle Nation among the Australian brands identified. SmartCompany reported that Pushys told some customers their historic data was exposed, although Pushys said it had stopped using Yotpo before the leak. David Jones's Yotpo exposure is separate from the breach of its own Rewards customer information system disclosed on 11 December. The same ABC list also named Bras n Things, Orange Sherbet, Billini and Meshki. The Sydney Morning Herald reported on 18 December that Billabong and Quiksilver were among brands contacting customers. Kmart emailed customers on 18 December, as reported by 7NEWS and EFTM, saying names, email addresses, order numbers and products purchased held by Yotpo were accessed, and that phone numbers, passwords, payment details and Kmart account information were not. Early Settler said in a notice dated 18 December that the information related to customers who purchased through its Australian website, earlysettler.com.au, and included names, email addresses, order numbers, order dates and products purchased, plus phone numbers for a smaller group of customers, but not payment card or bank details, passwords or identity documents; it said its own systems were not affected and that it had notified the OAIC. Henne posted a notice on its privacy policy page saying Yotpo told it on 10 December that an unauthorised third party had downloaded data from one of its internal systems, confirmed on 13 December that some Henne customers were included, and advised the access was contained on 14 December; the information involved was names, email addresses, phone numbers and details of past orders such as order numbers, dates and products purchased, with no payment card details or passwords. Beacon Lighting said in a support notice dated 18 December that the information accessed through Yotpo, which manages its product reviews, included customer names, email addresses and mobile numbers, that its website and internal account systems were not compromised, and that account passwords, payment card details and postal addresses were not involved; it said it had contacted affected customers and notified the OAIC. The brands said payment details and passwords were not involved. Yotpo has not named the affected merchants or said how many people were affected, and said on 14 December that the unauthorised access was contained. IKEA Australia said in a newsroom notice dated 21 December that Yotpo had confirmed certain IKEA customer data was accessed and downloaded, that customers who submitted a product review in 2024 or earlier may have been affected, and that IKEA systems were not affected. GUESS Australia, in a notice last updated 21 December, said a third-party provider used for product review, loyalty and SMS features confirmed on 13 December that personal information of GUESS Australia online store customers had been downloaded, including full name, email address, telephone number and order information, but not payment, banking, password, address or identity document details. ALEXANDRA said in a notice that Yotpo confirmed on 12 December that data including some ALEXANDRA customers' names, email addresses, phone numbers and past order details had been downloaded. Maggie Beer, The Hamper Emporium and Gifts Australia, part of Maggie Beer Holdings, said in a customer notice that Yotpo told them on 13 December that information including names and email addresses, telephone numbers for some individuals and, for some customers, order numbers, order dates and product names had been downloaded, and that they had notified the OAIC. The Nightly, in a list updated on 23 December, named further Australian brands whose customers were caught up in the Yotpo breach, including Fantastic Furniture, which it said emailed customers on 22 December, Endota, Hello Molly, Bulk Nutrients, Macro Mike, Archies Footwear, Boori, Mocka, Showpo, Pablo & Rusty's, Dr. Dough Donuts, Strandbags, Bed Threads, Kidstuff, Oboz, Roxy, Princess Polly, Mr Vitamins and Go-To Skincare, and reported that cybersecurity provider Ironsights had listed Ecosa, Industrie, Tiger Mist, I.AM.GIA, Tommee Tippee, Minimax and Supplementmart among those caught up. Beginning Boutique said in a public notice that Yotpo, its former provider, told it on 13 December 2026 that an unauthorised third party had downloaded customer information, including names, email addresses, some phone numbers and order details; Beginning Boutique said its own systems were not affected and that it had notified the OAIC. 7NEWS reported on 30 December 2026 that Culture Kings emailed customers that day saying Yotpo had confirmed on 13 December that an unauthorised third party copied customer information, including names, email addresses, phone numbers and details of products ordered, and that no payment details, passwords or addresses were accessed; Culture Kings said its own website and systems were not affected.",
    "operational_status": "no_operational_impact",
    "operational_note": "Kathmandu said its retail stores and online sales were unaffected and continued to operate as normal (RNZ, as reported by Tech Business News); Yotpo said its platform and services remain available",
    "operational_as_of": "2026-12-16",
@@ -2181,10 +2378,15 @@
      "title": "An important update about your information - Beginning Boutique",
      "url": "https://www.beginningboutique.com.au/pages/data-security-update",
      "date": null
+    },
+    {
+     "title": "Culture Kings warns customers personal information exposed in Yotpo cyberattack - 7NEWS",
+     "url": "https://7news.com.au/news/cyber-attack/culture-kings-warns-customers-personal-information-exposed-in-yotpo-cyberattack-c-23352761",
+     "date": "2026-12-30"
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-29"
+   "last_updated": "2026-12-31"
   },
   {
    "id": "2026-12-yurika-energy-queensland",
@@ -3340,12 +3542,17 @@
    "threat_actor": null,
    "status": "confirmed",
    "summary": "Woolworths Group told the ASX that criminals accessed a customer database, including names, dates of birth, addresses, emails, phones and Everyday Rewards numbers; card, bank and password data were not involved. On 8 December it found further suspicious activity and shut down online shopping and Rewards. A seller, KrimCo, claims 10.3 million records, which Woolworths has not verified.",
-   "operational_status": "disrupted",
-   "operational_note": "On 18 Dec Woolworths said online services will not be restored until the New Year and will return in stages; stores open, with supply gaps continuing, largest in south east Queensland and South Australia and for fresh food in Greater Melbourne and Greater Sydney; Everyday Rewards app and website remain offline; some products available via DoorDash; on 22 December Nine.com.au reported that online shopping via the app and website remained down, with no home deliveries or Direct to boot orders, while stock flow continued to improve as daily store deliveries ramped up",
-   "operational_as_of": "2026-12-22",
+   "operational_status": "partially_restored",
+   "operational_note": "On 31 December Woolworths said critical systems including SAP, warehouse management and core operational cloud infrastructure are again operational, and that customers can again browse products, prices and specials on the Woolworths website; on-demand grocery delivery has begun rolling out again via MILKRUN. Woolworths online shopping in Australia is expected to be back before the end of January, and all core retail systems are expected to be operational by the end of January",
+   "operational_as_of": "2026-12-31",
    "logo": "logos/2026-12-woolworths-group.png",
    "logo_source": "https://www.woolworthsgroup.com.au/etc.clientlibs/wwg/clientlibs/clientlib-site/resources/images/icons/apple-touch-icon.png",
    "sources": [
+    {
+     "title": "ASX Announcement 31 December 2026: Update on Woolworths Group cyber incidents",
+     "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html",
+     "date": "2026-12-31"
+    },
     {
      "title": "Woolworths shoppers warned of key changes to Christmas and New Year trading - Nine.com.au",
      "url": "https://www.nine.com.au/lifestyle/money/woolworths-christmas-new-year-2026-trading-hours-changes-20261223-p61ody.html",
@@ -3398,7 +3605,7 @@
     }
    ],
    "confidence": "High",
-   "last_updated": "2026-12-23"
+   "last_updated": "2026-12-31"
   },
   {
    "id": "2026-12-albury-wodonga-health",
